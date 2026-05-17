@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next build)",
+      "Bash(npx tsc:*)",
+      "Bash(cd:*)",
+      "Bash(pnpm build:*)",
+      "Bash(gh auth status:*)",
+      "Bash(npx vercel:*)"
+    ]
+  }
+}

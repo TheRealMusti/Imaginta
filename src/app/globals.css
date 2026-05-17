@@ -1,0 +1,310 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   IMAGINTA — MATHEMATICAL COLOUR ARCHITECTURE
+   Every value derives from base hue/saturation/lightness roots.
+   Change one root → every derived value shifts globally in harmony.
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ═══ BASE ROOTS — the mathematical source ═══ */
+  --hue-void: 285;
+  --hue-violet: 40;
+  --hue-success: 160;
+  --hue-error: 0;
+
+  --sat-void: 10%;
+  --sat-violet: 72%;
+
+  /* ═══ BACKGROUNDS — derived from void hue, varying lightness ═══ */
+  --color-void: hsl(var(--hue-void) var(--sat-void) 3%);
+  --color-elevated: hsl(var(--hue-void) var(--sat-void) 5%);
+  --color-surface: hsl(var(--hue-void) var(--sat-void) 7.5%);
+  --color-deep: hsl(var(--hue-void) var(--sat-void) 10%);
+
+  /* ═══ TEXT — warm white base, opacity tiers via alpha ═══ */
+  --text-base-h: 32;
+  --text-base-s: 18%;
+  --text-base-l: 95%;
+  --color-text-primary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l));
+  --color-text-secondary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.75);
+  --color-text-tertiary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.52);
+  --color-text-metadata: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.38);
+  --color-text-ghost: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.22);
+  --color-text-whisper: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.05);
+
+  /* ═══ ACCENT — Liquid Amber #DCA03C ═══ */
+  --color-accent: hsl(var(--hue-violet) var(--sat-violet) 55%);
+  --color-accent-bright: hsl(var(--hue-violet) var(--sat-violet) 50%);
+  --color-accent-dim: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.06);
+  --color-accent-mid: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.12);
+  --color-accent-glow: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
+  --color-accent-tint: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.03);
+
+  /* ═══ BORDERS — derived from text base at low alpha ═══ */
+  --color-border-hairline: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.04);
+  --color-border-default: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.05);
+  --color-border-hover: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.10);
+  --color-border-accent: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.10);
+  --color-border-accent-strong: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
+  --color-border-focus: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.60);
+
+  /* ═══ GLASS ═══ */
+  --color-glass-fill: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.015);
+  --color-glass-fill-hover: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.035);
+
+  /* ═══ SURFACE BEVEL — inner highlight for glass depth ═══ */
+  --shadow-surface-bevel: inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+  --shadow-surface-bevel-hover: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+
+  /* ═══ SHADOWS ═══ */
+  --shadow-card-hover: 0 4px 20px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.03);
+  --shadow-button-hover: 0 10px 40px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.30);
+  --shadow-focus-halo: 0 0 0 4px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.06);
+  --shadow-none: 0 0 0 transparent;
+
+  /* ═══ STATUS ═══ */
+  --color-status-online: hsl(var(--hue-success) 65% 52%);
+  --color-status-online-glow: hsl(var(--hue-success) 65% 52% / 0.30);
+  --color-status-error: hsl(var(--hue-error) 70% 60% / 0.40);
+
+  /* ═══ SELECTION ═══ */
+  --color-selection-bg: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.25);
+  --color-selection-text: var(--color-text-primary);
+
+  /* ═══ SCROLLBAR ═══ */
+  --color-scrollbar-thumb: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
+
+  /* ═══ MOTION ═══ */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --radius-glass: 16px;
+  --radius-pill: 50px;
+  --border-thin: 0.5px;
+  --border-focus: 2px;
+  --blur-glass: 8px;
+  --blur-nav: 12px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --container-padding: 20px;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   TAILWIND v4 @theme — Bridge CSS variables into Tailwind's utility system.
+   Maps the mathematical roots into semantic utility classes.
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+@theme {
+  /* Backgrounds */
+  --color-background: var(--color-void);
+  --color-bg-elevated: var(--color-elevated);
+  --color-bg-surface: var(--color-surface);
+  --color-bg-deep: var(--color-deep);
+
+  /* Text */
+  --color-text-display: var(--color-text-primary);
+  --color-text-muted: var(--color-text-tertiary);
+
+  /* Accent (legacy aliases for existing component usage) */
+  --color-vintage-gold: var(--color-accent);
+  --color-vintage-bone: var(--color-text-primary);
+  --color-accent-teal: var(--color-accent);
+
+  /* Animations */
+  --animate-marquee: marquee-scroll 25s linear infinite;
+}
+
+/* ═══ KEYFRAMES ═══ */
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes led-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes led-scan {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+@keyframes led-pulse-glow {
+
+  0%,
+  100% {
+    opacity: 0.35;
+    filter: drop-shadow(0 0 2px #7A00D6) drop-shadow(0 0 4px rgba(122, 0, 214, 0.4));
+  }
+
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 8px #7A00D6) drop-shadow(0 0 16px #DCA03C);
+  }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════════
+   GLOBAL STYLES
+   ═══════════════════════════════════════════════════════════════════════════════ */
+
+html {
+  background: var(--color-void);
+  color: var(--color-text-secondary);
+  scrollbar-color: var(--color-scrollbar-thumb) transparent;
+  scrollbar-width: thin;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-selection-bg);
+  color: var(--color-selection-text);
+}
+
+*:focus-visible {
+  outline: var(--border-focus) solid var(--color-border-focus);
+  outline-offset: 3px;
+  box-shadow: var(--shadow-focus-halo);
+  transition: outline-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* ═══ SCROLLBAR ═══ */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar-thumb);
+  border-radius: var(--radius-pill);
+}
+
+/* ═══ TYPOGRAPHY DEFAULTS ═══ */
+
+@layer base {
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  /* ── Patch 01: Bespoke Typographic Rhythm ── */
+
+  /* Massive serif headlines — tracked tight for editorial density */
+  h1 {
+    letter-spacing: -0.03em;
+  }
+
+  h2 {
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    letter-spacing: -0.015em;
+  }
+
+  /* Body text defaults to secondary to reduce glare on obsidian */
+  body {
+    color: var(--color-text-secondary);
+  }
+
+  /* Paragraphs and list items use secondary by default */
+  p,
+  li,
+  dd,
+  figcaption {
+    color: var(--color-text-secondary);
+  }
+
+  /* Only primary headlines get full white */
+  h1,
+  h2 {
+    color: var(--color-text-primary);
+  }
+
+  h3 {
+    color: var(--color-text-primary);
+  }
+}
+
+/* ═══ UTILITIES ═══ */
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ── Patch 01: Editorial label — loose-tracked uppercase sans ── */
+  .label-editorial {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+  }
+
+  /* ── Patch 02: Glass surface with inner bevel highlight ── */
+  .surface-glass {
+    background: var(--color-glass-fill);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--color-border-hairline);
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+  }
+
+  .surface-glass:hover {
+    background: var(--color-glass-fill-hover);
+    border-color: var(--color-border-hover);
+  }
+}
