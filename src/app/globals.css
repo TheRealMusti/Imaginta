@@ -6,15 +6,25 @@
    Change one root → every derived value shifts globally in harmony.
    ═══════════════════════════════════════════════════════════════════════════════ */
 
+@property --hue-accent { syntax: '<number>'; inherits: true; initial-value: 228; }
+@property --sat-accent { syntax: '<percentage>'; inherits: true; initial-value: 62%; }
+@property --l-accent { syntax: '<percentage>'; inherits: true; initial-value: 67%; }
+
 :root {
-  /* ═══ BASE ROOTS — the mathematical source ═══ */
-  --hue-void: 285;
+  /* ═══ BASE ROOTS — Abyssal Cobalt ═══ */
+  --hue-void: 230;
   --hue-violet: 40;
   --hue-success: 160;
   --hue-error: 0;
 
-  --sat-void: 10%;
+  --sat-void: 8%;
+
+  --hue-accent: 228;
+  --sat-accent: 62%;
+  --l-accent: 67%;
+
   --sat-violet: 72%;
+  --lit-violet: 55%;
 
   /* ═══ BACKGROUNDS — derived from void hue, varying lightness ═══ */
   --color-void: hsl(var(--hue-void) var(--sat-void) 3%);
@@ -22,10 +32,10 @@
   --color-surface: hsl(var(--hue-void) var(--sat-void) 7.5%);
   --color-deep: hsl(var(--hue-void) var(--sat-void) 10%);
 
-  /* ═══ TEXT — warm white base, opacity tiers via alpha ═══ */
-  --text-base-h: 32;
-  --text-base-s: 18%;
-  --text-base-l: 95%;
+  /* ═══ TEXT — Pure White ═══ */
+  --text-base-h: 225;
+  --text-base-s: 5%;
+  --text-base-l: 97%;
   --color-text-primary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l));
   --color-text-secondary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.75);
   --color-text-tertiary: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.52);
@@ -33,21 +43,21 @@
   --color-text-ghost: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.22);
   --color-text-whisper: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.05);
 
-  /* ═══ ACCENT — Liquid Amber #DCA03C ═══ */
-  --color-accent: hsl(var(--hue-violet) var(--sat-violet) 55%);
-  --color-accent-bright: hsl(var(--hue-violet) var(--sat-violet) 50%);
-  --color-accent-dim: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.06);
-  --color-accent-mid: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.12);
-  --color-accent-glow: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
-  --color-accent-tint: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.03);
+  /* ═══ ACCENT — Dynamic Atmosphere ═══ */
+  --color-accent: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent));
+  --color-accent-bright: hsl(var(--hue-accent) var(--sat-accent) calc(var(--l-accent) - 5%));
+  --color-accent-dim: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.06);
+  --color-accent-mid: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.12);
+  --color-accent-glow: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.20);
+  --color-accent-tint: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.03);
 
   /* ═══ BORDERS — derived from text base at low alpha ═══ */
   --color-border-hairline: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.04);
   --color-border-default: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.05);
   --color-border-hover: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.10);
-  --color-border-accent: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.10);
-  --color-border-accent-strong: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
-  --color-border-focus: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.60);
+  --color-border-accent: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.10);
+  --color-border-accent-strong: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.20);
+  --color-border-focus: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.60);
 
   /* ═══ GLASS ═══ */
   --color-glass-fill: hsl(var(--text-base-h) var(--text-base-s) var(--text-base-l) / 0.015);
@@ -58,10 +68,16 @@
   --shadow-surface-bevel-hover: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
 
   /* ═══ SHADOWS ═══ */
-  --shadow-card-hover: 0 4px 20px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.03);
-  --shadow-button-hover: 0 10px 40px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.30);
-  --shadow-focus-halo: 0 0 0 4px hsl(var(--hue-violet) var(--sat-violet) 55% / 0.06);
+  --shadow-card-hover: 0 4px 20px hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.03);
+  --shadow-button-hover: 0 10px 40px hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.30);
+  --shadow-focus-halo: 0 0 0 4px hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.06);
   --shadow-none: 0 0 0 transparent;
+
+  /* ═══ GLOWS — mathematically derived from void blue ═══ */
+  --color-blue-glow: hsl(var(--hue-void) 85% 55%);
+  --color-blue-glow-dim: hsl(var(--hue-void) 85% 55% / 0.4);
+  --color-blue-glow-fade: hsl(var(--hue-void) 85% 55% / 0.2);
+  --color-blue-glow-strong: hsl(var(--hue-void) 85% 55% / 0.6);
 
   /* ═══ STATUS ═══ */
   --color-status-online: hsl(var(--hue-success) 65% 52%);
@@ -69,11 +85,11 @@
   --color-status-error: hsl(var(--hue-error) 70% 60% / 0.40);
 
   /* ═══ SELECTION ═══ */
-  --color-selection-bg: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.25);
+  --color-selection-bg: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.25);
   --color-selection-text: var(--color-text-primary);
 
   /* ═══ SCROLLBAR ═══ */
-  --color-scrollbar-thumb: hsl(var(--hue-violet) var(--sat-violet) 55% / 0.20);
+  --color-scrollbar-thumb: hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.20);
 
   /* ═══ MOTION ═══ */
   --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
@@ -83,6 +99,8 @@
   --border-focus: 2px;
   --blur-glass: 8px;
   --blur-nav: 12px;
+
+  transition: --hue-accent 1.4s ease, --sat-accent 1.4s ease, --l-accent 1.4s ease;
 }
 
 @media (max-width: 768px) {
@@ -159,12 +177,12 @@
   0%,
   100% {
     opacity: 0.35;
-    filter: drop-shadow(0 0 2px #7A00D6) drop-shadow(0 0 4px rgba(122, 0, 214, 0.4));
+    filter: drop-shadow(0 0 2px var(--color-blue-glow-dim)) drop-shadow(0 0 4px var(--color-blue-glow-fade));
   }
 
   50% {
     opacity: 1;
-    filter: drop-shadow(0 0 8px #7A00D6) drop-shadow(0 0 16px #DCA03C);
+    filter: drop-shadow(0 0 8px var(--color-blue-glow)) drop-shadow(0 0 16px var(--color-blue-glow-strong));
   }
 }
 
@@ -191,7 +209,7 @@ body {
   color: var(--color-selection-text);
 }
 
-*:focus-visible {
+*:focus-visible:not(input):not(textarea) {
   outline: var(--border-focus) solid var(--color-border-focus);
   outline-offset: 3px;
   box-shadow: var(--shadow-focus-halo);

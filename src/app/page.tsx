@@ -5,81 +5,94 @@ import { Navbar } from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
 import { Services } from "@/components/sections/Services";
+import { Solutions } from "@/components/sections/Solutions";
 import { Process } from "@/components/sections/Process";
 import { TechStack } from "@/components/sections/TechStack";
 import { Hosting } from "@/components/sections/Hosting";
 import { UseCases } from "@/components/sections/UseCases";
 import { Vision } from "@/components/sections/Vision";
 import { ClientVoices } from "@/components/sections/ClientVoices";
+import { BookingSection } from "@/components/sections/BookingSection";
 import { Contact } from "@/components/sections/Contact";
 import { HorizonDivider } from "@/components/ui/HorizonDivider";
 import { StoryBlock } from "@/components/ui/StoryBlock";
 import { Footer } from "@/components/layout/Footer";
-
 export default function Home() {
   return (
-    <main className="relative min-h-screen bg-background text-white/90 selection:bg-accent-teal/30">
-      <Navbar />
+      <main className="relative min-h-screen bg-background text-white/90 selection:bg-accent-teal/30">
+        <Navbar />
 
-      <StoryBlock>
-        <Hero />
-      </StoryBlock>
+        <StoryBlock>
+          <Hero />
+        </StoryBlock>
 
-      <HorizonDivider />
-      
-      <StoryBlock>
-        <About />
-      </StoryBlock>
+        <HorizonDivider />
+        
+        <StoryBlock>
+          <About />
+        </StoryBlock>
 
-      <HorizonDivider />
+        <HorizonDivider />
 
-      <StoryBlock>
-        <Services />
-      </StoryBlock>
+        <StoryBlock>
+          <Services />
+        </StoryBlock>
 
-      <HorizonDivider />
+        <HorizonDivider />
 
-      <StoryBlock>
-        <UseCases />
-      </StoryBlock>
-      
-      <HorizonDivider />
+        <StoryBlock>
+          <Solutions />
+        </StoryBlock>
 
-      <StoryBlock>
-        <ClientVoices />
-      </StoryBlock>
+        <HorizonDivider />
 
-      <HorizonDivider />
+        <StoryBlock>
+          <UseCases />
+        </StoryBlock>
+        
+        <HorizonDivider />
 
-      <StoryBlock>
-        <Process />
-      </StoryBlock>
+        <StoryBlock>
+          <ClientVoices />
+        </StoryBlock>
 
-      <HorizonDivider />
+        <HorizonDivider />
 
-      <StoryBlock>
-        <TechStack />
-      </StoryBlock>
+        <StoryBlock>
+          <Process />
+        </StoryBlock>
 
-      <HorizonDivider />
+        <HorizonDivider />
 
-      <StoryBlock>
-        <Hosting />
-      </StoryBlock>
-      
-      <HorizonDivider />
+        <StoryBlock>
+          <TechStack />
+        </StoryBlock>
 
-      <StoryBlock>
-        <Vision />
-      </StoryBlock>
-      
-      <HorizonDivider />
+        <HorizonDivider />
 
-      <StoryBlock>
-        <Contact />
-      </StoryBlock>
-      
-      <Footer />
-    </main>
+        <StoryBlock>
+          <Hosting />
+        </StoryBlock>
+        
+        <HorizonDivider />
+
+        <StoryBlock>
+          <Vision />
+        </StoryBlock>
+        
+        <HorizonDivider />
+
+        <StoryBlock>
+          <BookingSection />
+        </StoryBlock>
+        
+        <HorizonDivider />
+
+        <StoryBlock>
+          <Contact />
+        </StoryBlock>
+        
+        <Footer />
+      </main>
   );
 }

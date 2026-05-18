@@ -18,7 +18,7 @@ export const VioletWashBackground = () => {
         style={{
           opacity,
           y: translateY,
-          background: "linear-gradient(to bottom, #7A00D6 0%, rgba(9, 9, 11, 0) 100%)",
+          background: "linear-gradient(to bottom, #2563EB 0%, rgba(9, 9, 11, 0) 100%)",
         }}
         className="absolute top-0 left-0 w-full h-[200vh] blur-[150px]"
       />

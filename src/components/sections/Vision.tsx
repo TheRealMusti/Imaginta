@@ -51,6 +51,7 @@ const MagneticLink = ({
 };
 
 const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+const WARM_PINK = "var(--color-accent, hsl(352, 40%, 68%))";
 
 const fadeIn = (delay: number) => ({
   hidden: { y: 20, opacity: 0 },
@@ -67,7 +68,7 @@ export const Vision = () => {
   return (
     <section 
       id="vision"
-      className="bg-[#09090B] w-full min-h-[86vh] lg:h-[86vh] flex items-center py-24 lg:py-0 overflow-hidden selection:bg-[#7A00D6]/20"
+      className="bg-[#09090B] w-full min-h-[86vh] lg:h-[86vh] flex items-center py-24 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       <div className="max-w-[1800px] w-full mx-auto px-6 md:px-12 lg:px-20">
 
@@ -81,7 +82,7 @@ export const Vision = () => {
             viewport={VIEWPORT_ONCE}
             className="col-span-1 md:col-span-2"
           >
-            <span className="font-sans text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-[#7A00D6]">
+            <span className="font-sans text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em]" style={{ color: WARM_PINK }}>
               OUR VISION
             </span>
           </motion.div>
@@ -93,10 +94,10 @@ export const Vision = () => {
               initial="hidden"
               whileInView="visible"
               viewport={VIEWPORT_ONCE}
-              className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#EDEDEB] leading-[1.05] tracking-tight mb-12 lg:mb-20"
+              className="font-serif text-[clamp(2.5rem,7.5vw,7.5rem)] leading-[0.9] tracking-tighter text-[#EDEDEB] mb-12 lg:mb-20"
             >
-              We Build Your <br className="hidden lg:block" />
-              <span className="italic text-[#EDEDEB]/30">Unfair</span> Advantage.
+              We Build <br className="hidden lg:block" />
+              Absolute <span className="italic" style={{ color: WARM_PINK }}>Leverage</span>.
             </motion.h2>
 
             {/* ── 3. The Narrative (Column 6-10) ── */}
@@ -107,11 +108,9 @@ export const Vision = () => {
                   initial="hidden"
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
-                  className="font-sans text-lg md:text-xl text-[color:var(--color-text-secondary)] leading-relaxed font-light"
+                  className="font-sans text-xl md:text-2xl text-[#EDEDEB] leading-relaxed font-light font-sans"
                 >
-                  We don't just build websites; we build high-performance tools that give your business 
-                  the edge it needs. Our goal is to make your operations so smooth and your online 
-                  presence so powerful that <span className="text-[#EDEDEB] font-normal">nobody can compete with you.</span>
+                  We build digital engines that put you years ahead of your market. We simplify your operations, accelerate your growth, and secure your dominance.
                 </motion.p>
 
                 <motion.p
@@ -119,11 +118,9 @@ export const Vision = () => {
                   initial="hidden"
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
-                  className="font-sans text-lg md:text-xl text-[color:var(--color-text-secondary)] leading-relaxed font-light"
+                  className="font-sans text-lg md:text-xl text-[#EDEDEB]/70 leading-relaxed font-light font-sans"
                 >
-                  We believe in a true partnership. As you grow, we grow with you, acting as your long-term 
-                  technical partner to elevate every part of your business. We handle the complex tech 
-                  so you can focus on what you do best: <span className="italic text-[#7A00D6]">Leading your industry.</span>
+                  We act as your long-term technical force. We handle all the complexity so you can focus completely on what you do best: <span className="italic font-semibold" style={{ color: WARM_PINK }}>winning.</span>
                 </motion.p>
 
                 {/* ── 4. The Magnetic CTA ── */}
@@ -138,9 +135,9 @@ export const Vision = () => {
                     href="#contact"
                     className="inline-flex items-center gap-6 group/cta"
                   >
-                    <div className="w-12 h-px bg-[#7A00D6]/30 group-hover/cta:w-20 transition-all duration-500 ease-[0.16,1,0.3,1]" />
-                    <span className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#7A00D6]">
-                      Start Your Growth
+                    <div className="w-12 h-px group-hover/cta:w-20 transition-all duration-500 ease-[0.16,1,0.3,1]" style={{ backgroundColor: "var(--color-border-accent-strong, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.3))" }} />
+                    <span className="font-sans text-xs font-bold uppercase tracking-[0.2em]" style={{ color: WARM_PINK }}>
+                      Scale Now
                     </span>
                   </MagneticLink>
                 </motion.div>

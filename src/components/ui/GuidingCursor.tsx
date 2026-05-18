@@ -90,7 +90,7 @@ export const GuidingCursor = () => {
           opacity: isHovering ? 0 : 1,
         }}
         transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-[#7A00D6]/60"
+        className="absolute -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-[#2563EB]/60"
       />
 
       {/* Ring — interactive hover state */}
@@ -100,7 +100,7 @@ export const GuidingCursor = () => {
           opacity: isHovering ? 1 : 0,
         }}
         transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute -translate-x-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-[#7A00D6]/30"
+        className="absolute -translate-x-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-[#2563EB]/30"
       />
     </motion.div>
   );

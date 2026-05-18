@@ -4,6 +4,8 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 
+const TURQUOISE_BLUSH = "var(--color-accent, hsl(172, 22%, 60%))";
+
 const STEPS = [
   {
     id: "01",
@@ -47,7 +49,8 @@ export const Process = () => {
   return (
     <section 
       id="process"
-      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-16 lg:py-0 overflow-hidden"
+      data-atmosphere="process"
+      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-16 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       {/* ── Background Elements ── */}
       <div className="absolute inset-0 pointer-events-none">
@@ -61,8 +64,8 @@ export const Process = () => {
         <div className="w-full lg:w-[40%] flex flex-col items-start gap-8 lg:gap-12">
           <header className="flex flex-col gap-4 lg:gap-6">
             <div className="flex items-center gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-[#7A00D6]" />
-              <span className="font-sans text-[10px] uppercase tracking-[0.2em] text-[#7A00D6] font-bold">Methodology</span>
+              <div className="w-1.5 h-1.5 rounded-full" style={{ background: TURQUOISE_BLUSH }} />
+              <span className="font-sans text-[10px] uppercase tracking-[0.2em] font-semibold" style={{ color: TURQUOISE_BLUSH }}>Methodology</span>
             </div>
             <h2 className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#EDEDEB] tracking-tighter leading-none">
               Strategic <br /> <span className="italic text-[#EDEDEB]/30">Flow.</span>
@@ -71,8 +74,8 @@ export const Process = () => {
 
           {/* Large Vertical Watermark */}
           <div className="hidden lg:block select-none pointer-events-none">
-             <span className="font-serif text-[10rem] text-white/[0.02] leading-none [writing-mode:vertical-lr] rotate-180 uppercase tracking-tighter">
-               Process
+             <span className="font-serif text-[10rem] text-white/[0.015] leading-none [writing-mode:vertical-lr] rotate-180 uppercase tracking-tighter">
+                Process
              </span>
           </div>
         </div>
@@ -92,13 +95,16 @@ export const Process = () => {
                 {/* Step Row */}
                 <div className={cn(
                   "relative py-6 lg:py-8 border-b border-[color:var(--color-border-hairline)] transition-all duration-700 ease-[0.16,1,0.3,1]",
-                  isActive ? "opacity-100" : "opacity-10"
+                  isActive ? "opacity-100" : "opacity-15"
                 )}>
                   <div className="flex items-center gap-8 lg:gap-12">
-                     <h3 className={cn(
-                       "font-serif text-2xl md:text-4xl lg:text-5xl text-[#EDEDEB] tracking-tight transition-all duration-700",
-                       isActive ? "translate-x-4 italic text-[#7A00D6]" : "translate-x-0"
-                     )}>
+                     <h3 
+                       className={cn(
+                         "font-serif text-2xl md:text-4xl lg:text-5xl tracking-tight transition-all duration-700",
+                         isActive ? "translate-x-4 italic font-normal" : "translate-x-0"
+                       )}
+                       style={{ color: isActive ? TURQUOISE_BLUSH : "#EDEDEB" }}
+                     >
                        {step.title}
                      </h3>
                   </div>
@@ -122,8 +128,8 @@ export const Process = () => {
                              {step.tags.map((tag) => (
                                <span
                                  key={tag}
-                                 className="px-3 py-1 border border-[color:var(--color-border-hairline)] bg-[color:var(--color-glass-fill)] text-[color:var(--color-text-metadata)] font-sans text-[8px] uppercase tracking-[0.2em]"
-                                 style={{ boxShadow: "var(--shadow-surface-bevel)" }}
+                                 className="px-3 py-1 border border-white/[0.06] bg-white/[0.005] text-[color:var(--color-text-metadata)] font-sans text-[8px] uppercase tracking-[0.2em]"
+                                 style={{ boxShadow: "inset 0 1px 0 0 rgba(255, 255, 255, 0.01)" }}
                                >
                                  {tag}
                                </span>
@@ -144,7 +150,10 @@ export const Process = () => {
           })}
 
           {/* Background Highlight Shadow */}
-          <div className="absolute -left-10 lg:-left-20 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-[#7A00D6]/10 to-transparent pointer-events-none" />
+          <div 
+            className="absolute -left-10 lg:-left-20 top-0 bottom-0 w-px pointer-events-none" 
+            style={{ backgroundImage: `linear-gradient(to bottom, transparent, var(--color-accent-glow, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.08)), transparent)` }}
+          />
         </div>
 
       </div>

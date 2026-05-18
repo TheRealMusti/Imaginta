@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { GlobalEnvironment } from "@/components/layout/GlobalEnvironment";
+import { AtmosphereProvider } from "@/components/AtmosphereProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -27,7 +28,9 @@ export default function RootLayout({
     <html lang="en" className="relative">
       <body className={`${inter.variable} ${playfair.variable} font-sans`}>
         <GlobalEnvironment>
-          {children}
+          <AtmosphereProvider>
+            {children}
+          </AtmosphereProvider>
         </GlobalEnvironment>
       </body>
     </html>

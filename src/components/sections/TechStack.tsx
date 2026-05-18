@@ -1,8 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
+
+const WARM_VIOLET = "var(--color-accent, hsl(270, 22%, 62%))";
 
 const INFRASTRUCTURE = [
   {
@@ -40,11 +42,17 @@ export const TechStack = () => {
   return (
     <section
       id="technology"
-      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] py-16 lg:py-0 overflow-hidden flex flex-col justify-center"
+      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] py-16 lg:py-0 overflow-hidden flex flex-col justify-center border-b border-white/[0.04]"
     >
-      {/* ── Background Atmosphere ── */}
+      {/* ── Background Atmosphere (Lightweight Warm Violet Glow) ── */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#7A00D6]/[0.01] blur-[150px] rounded-full" />
+        <div 
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] blur-[150px] rounded-full" 
+          style={{
+            backgroundImage: `radial-gradient(circle, var(--color-accent, hsl(270, 22%, 62%)) 0%, transparent 70%)`,
+            opacity: 0.012
+          }}
+        />
       </div>
 
       <div className="relative z-10 max-w-[1600px] w-full mx-auto px-6 md:px-12 lg:px-20 flex flex-col justify-center">
@@ -75,7 +83,8 @@ export const TechStack = () => {
                     height: isHovered ? "100%" : "0%",
                     opacity: isHovered ? 1 : 0 
                   }}
-                  className="absolute left-0 top-0 w-[2px] bg-[#7A00D6] z-20"
+                  className="absolute left-0 top-0 w-[2px] z-20"
+                  style={{ background: WARM_VIOLET }}
                   transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 />
 
@@ -93,14 +102,14 @@ export const TechStack = () => {
                         key={tIdx} 
                         className={cn(
                           "flex items-center gap-4 transition-all duration-500",
-                          isHovered ? "opacity-100 translate-x-0" : "opacity-30"
+                          isHovered ? "opacity-100 translate-x-0" : "opacity-[0.45]"
                         )}
                         style={{ transitionDelay: `${tIdx * 50}ms` }}
                        >
-                         <div className={cn(
-                           "w-1 h-1 rounded-full transition-colors duration-500",
-                           isHovered ? "bg-[#7A00D6]" : "bg-white/20"
-                         )} />
+                         <div 
+                           className="w-1 h-1 rounded-full transition-colors duration-500" 
+                           style={{ background: isHovered ? WARM_VIOLET : "rgba(255, 255, 255, 0.2)" }}
+                         />
                          <span className="font-sans text-[11px] uppercase tracking-widest text-[#EDEDEB]/80">
                            {tool}
                          </span>
@@ -110,10 +119,13 @@ export const TechStack = () => {
                 </div>
 
                 {/* Subtle Hover Glow */}
-                <div className={cn(
-                   "absolute inset-0 bg-[#7A00D6]/[0.02] opacity-0 transition-opacity duration-700",
-                   isHovered ? "opacity-100" : "opacity-0"
-                )} />
+                <div 
+                  className={cn(
+                     "absolute inset-0 opacity-0 transition-opacity duration-700 pointer-events-none",
+                     isHovered ? "opacity-100" : "opacity-0"
+                  )} 
+                  style={{ backgroundColor: "var(--color-accent-glow, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.015))" }}
+                />
               </div>
             );
           })}

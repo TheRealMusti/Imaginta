@@ -3,10 +3,11 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { ArrowUpRight, TrendingUp } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 /* ── Constants ─────────────────────────────────────────────────────── */
 const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+const WARM_PINK = "var(--color-accent, hsl(352, 40%, 68%))";
 
 const TESTIMONIALS = [
   {
@@ -49,12 +50,18 @@ export const ClientVoices = () => {
   return (
     <section 
       id="testimonials"
-      className="relative w-full bg-[#09090B] h-[69vh] max-h-[69vh] flex flex-col items-center justify-center overflow-hidden perspective-[2000px]"
+      className="relative w-full bg-[#09090B] h-[69vh] max-h-[69vh] flex flex-col items-center justify-center overflow-hidden perspective-[2000px] border-b border-white/[0.04]"
     >
-      {/* ── Atmospheric Void ── */}
+      {/* ── Atmospheric Void (Lightweight Warm Pink wash) ── */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#7A00D6]/[0.03] blur-[150px] rounded-full" />
-        <div className="absolute inset-0 opacity-[0.02]" 
+        <div 
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] blur-[150px] rounded-full" 
+          style={{
+            backgroundImage: `radial-gradient(circle, var(--color-accent, hsl(352, 40%, 68%)) 0%, transparent 70%)`,
+            opacity: 0.012
+          }}
+        />
+        <div className="absolute inset-0 opacity-[0.015]" 
              style={{ backgroundImage: "radial-gradient(circle at 2px 2px, white 1px, transparent 0)", backgroundSize: "40px 40px" }} />
       </div>
 
@@ -71,15 +78,18 @@ export const ClientVoices = () => {
               transition={{ duration: 1.2, ease: SILKY_EASE }}
               className="absolute inset-0 flex flex-col items-center justify-center text-center"
             >
-              {/* Metric Badge */}
+              {/* Metric Badge (Warm Pink styling) */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
-                className="mb-6 px-5 py-1.5 rounded-full border border-[color:var(--color-border-accent)] bg-[color:var(--color-glass-fill)] backdrop-blur-xl"
-                style={{ boxShadow: "var(--shadow-surface-bevel)" }}
+                className="mb-6 px-5 py-1.5 rounded-full border bg-white/[0.005] backdrop-blur-xl"
+                style={{ 
+                  borderColor: "var(--color-border-accent, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.15))",
+                  boxShadow: "inset 0 1px 0 0 rgba(255, 255, 255, 0.015)" 
+                }}
               >
-                <span className="font-sans text-xs md:text-sm text-[#7A00D6] tracking-[0.2em] uppercase font-bold">
+                <span className="font-sans text-xs md:text-sm tracking-[0.2em] uppercase font-bold" style={{ color: WARM_PINK }}>
                   {TESTIMONIALS[activeIndex].metric}
                 </span>
               </motion.div>
@@ -87,7 +97,8 @@ export const ClientVoices = () => {
               {/* Massive Quote */}
               <div className="relative mb-10 max-w-5xl">
                 <motion.span 
-                  className="absolute -left-12 -top-10 font-serif italic text-[10rem] text-[#7A00D6]/[0.03] select-none pointer-events-none"
+                  className="absolute -left-12 -top-10 font-serif italic text-[10rem] select-none pointer-events-none"
+                  style={{ color: "var(--color-accent-glow, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.02))" }}
                 >
                   "
                 </motion.span>
@@ -99,11 +110,11 @@ export const ClientVoices = () => {
               {/* Attribution */}
               <div className="flex flex-col items-center gap-3">
                 <div className="flex items-center gap-4">
-                  <div className="h-px w-6 bg-[#7A00D6]/30" />
+                  <div className="h-px w-6" style={{ backgroundColor: "var(--color-border-accent, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.15))" }} />
                   <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[color:var(--color-text-primary)]">
                     {TESTIMONIALS[activeIndex].author}
                   </span>
-                  <div className="h-px w-6 bg-[#7A00D6]/30" />
+                  <div className="h-px w-6" style={{ backgroundColor: "var(--color-border-accent, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.15))" }} />
                 </div>
                 <span className="font-serif italic text-base text-[color:var(--color-text-metadata)]">
                   {TESTIMONIALS[activeIndex].company}
@@ -122,10 +133,12 @@ export const ClientVoices = () => {
               className="group relative flex items-center justify-end"
             >
               <div 
-                className={cn(
-                  "w-1 h-1 rounded-full transition-all duration-500",
-                  idx === activeIndex ? "bg-[#7A00D6] scale-150 shadow-[0_0_10px_#7A00D6]" : "bg-white/10 group-hover:bg-white/30"
-                )}
+                className="w-1.5 h-1.5 rounded-full transition-all duration-500"
+                style={{
+                  backgroundColor: idx === activeIndex ? WARM_PINK : "rgba(255, 255, 255, 0.1)",
+                  boxShadow: idx === activeIndex ? "0 0 10px var(--color-accent)" : "none",
+                  transform: idx === activeIndex ? "scale(1.5)" : "scale(1)"
+                }}
               />
             </button>
           ))}

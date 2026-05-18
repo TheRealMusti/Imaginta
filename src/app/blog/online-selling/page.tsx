@@ -8,13 +8,13 @@ import Image from "next/image";
 
 export default function OnlineSellingBlog() {
   return (
-    <main className="relative min-h-screen bg-[#09090B] text-[#EDEDEB] font-sans selection:bg-[#7A00D6]/30">
+    <main className="relative min-h-screen bg-[#09090B] text-[#EDEDEB] font-sans selection:bg-[#2563EB]/30">
       
       {/* ── Navigation Bridge ── */}
       <nav className="fixed top-0 left-0 w-full z-50 px-6 py-8 md:px-12 lg:px-20 pointer-events-none">
         <Link 
           href="/#scenarios" 
-          className="group pointer-events-auto flex items-center gap-4 bg-white/[0.03] backdrop-blur-md border border-white/[0.05] px-6 py-3 rounded-full w-fit hover:border-[#7A00D6] transition-all duration-500"
+          className="group pointer-events-auto flex items-center gap-4 bg-white/[0.03] backdrop-blur-md border border-white/[0.05] px-6 py-3 rounded-full w-fit hover:border-[#2563EB] transition-all duration-500"
         >
           <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" />
           <span className="font-mono text-[10px] uppercase tracking-[0.2em]">Back to Gallery</span>
@@ -30,7 +30,7 @@ export default function OnlineSellingBlog() {
           className="flex flex-col items-center text-center gap-8"
         >
           <div className="flex items-center gap-4">
-            <span className="px-4 py-1.5 rounded-full border border-[#7A00D6]/30 bg-[#7A00D6]/5 text-[#7A00D6] font-mono text-[10px] uppercase tracking-widest font-bold">
+            <span className="px-4 py-1.5 rounded-full border border-[#2563EB]/30 bg-[#2563EB]/5 text-[#2563EB] font-mono text-[10px] uppercase tracking-widest font-bold">
               Local Commerce
             </span>
             <span className="text-white/20 font-mono text-[10px] tracking-widest">MAY 2026</span>
@@ -76,7 +76,7 @@ export default function OnlineSellingBlog() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 my-12">
             <div className="flex flex-col gap-4 p-8 border border-white/[0.05] bg-white/[0.01]">
-              <RefreshCw className="text-[#7A00D6]" size={32} />
+              <RefreshCw className="text-[#2563EB]" size={32} />
               <h4 className="font-serif text-2xl text-white">One Single Truth</h4>
               <p className="text-sm text-white/50 leading-relaxed">
                 Your POS and your website become one. Sell in person or sell online—the inventory 
@@ -84,7 +84,7 @@ export default function OnlineSellingBlog() {
               </p>
             </div>
             <div className="flex flex-col gap-4 p-8 border border-white/[0.05] bg-white/[0.01]">
-              <Store className="text-[#7A00D6]" size={32} />
+              <Store className="text-[#2563EB]" size={32} />
               <h4 className="font-serif text-2xl text-white">The BOPIS Advantage</h4>
               <p className="text-sm text-white/50 leading-relaxed">
                 "Buy Online, Pick Up In-Store" is the secret weapon of local retail. Give customers 
@@ -100,10 +100,10 @@ export default function OnlineSellingBlog() {
             We build that trust through technical precision.
           </p>
 
-          <div className="flex items-center gap-8 p-10 border-l-2 border-[#7A00D6] bg-[#7A00D6]/5 my-12">
-             <Truck className="text-[#7A00D6] shrink-0" size={40} />
+          <div className="flex items-center gap-8 p-10 border-l-2 border-[#2563EB] bg-[#2563EB]/5 my-12">
+             <Truck className="text-[#2563EB] shrink-0" size={40} />
              <div className="flex flex-col gap-2">
-               <span className="font-mono text-[10px] uppercase tracking-widest text-[#7A00D6] font-bold">The Logistics Result</span>
+               <span className="font-mono text-[10px] uppercase tracking-widest text-[#2563EB] font-bold">The Logistics Result</span>
                <p className="text-white text-xl leading-snug">
                  Integrated stores see a 35% increase in repeat local customers who prefer 
                  the convenience of digital browsing paired with physical fulfillment.
@@ -122,7 +122,7 @@ export default function OnlineSellingBlog() {
       <section className="relative py-32 px-6 border-t border-white/[0.05]">
         <div className="max-w-[1200px] mx-auto flex flex-col items-center gap-12 text-center">
            <div className="flex flex-col gap-4">
-              <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#7A00D6] font-bold">Solution Showcase</span>
+              <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#2563EB] font-bold">Solution Showcase</span>
               <h2 className="font-serif text-5xl md:text-7xl text-white tracking-tighter">
                 Ready to <span className="italic text-white/30">Grow</span> Your Shop?
               </h2>
@@ -130,7 +130,7 @@ export default function OnlineSellingBlog() {
            
            <Link 
             href="/#contact"
-            className="group flex items-center gap-6 px-12 py-6 bg-[#7A00D6] text-white font-mono text-[11px] uppercase tracking-[0.4em] font-black hover:bg-[#8A10E6] transition-all duration-500 shadow-[0_0_40px_rgba(122,0,214,0.4)]"
+            className="group flex items-center gap-6 px-12 py-6 bg-[#2563EB] text-white font-mono text-[11px] uppercase tracking-[0.4em] font-black hover:bg-[#8A10E6] transition-all duration-500 shadow-[0_0_40px_rgba(37, 99, 235,0.4)]"
            >
              Start Your Transformation
              <ArrowRight size={18} className="group-hover:translate-x-2 transition-transform" />
@@ -140,7 +140,7 @@ export default function OnlineSellingBlog() {
 
       {/* ── Footer Link ── */}
       <footer className="py-20 text-center border-t border-white/[0.03]">
-        <Link href="/#scenarios" className="text-white/20 hover:text-[#7A00D6] transition-colors font-mono text-[10px] uppercase tracking-widest">
+        <Link href="/#scenarios" className="text-white/20 hover:text-[#2563EB] transition-colors font-mono text-[10px] uppercase tracking-widest">
           View Other Case Studies
         </Link>
       </footer>

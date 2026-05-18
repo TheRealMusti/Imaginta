@@ -11,17 +11,17 @@ const SOLUTION_SPECS = [
   {
     title: "Instant Qualification",
     description: "Every lead is automatically vetted against your ideal customer profile within seconds of submission.",
-    icon: <Target className="text-[#7A00D6]" size={20} />
+    icon: <Target className="text-[#2563EB]" size={20} />
   },
   {
     title: "Zero-Lag Scheduling",
     description: "Connect directly to your field crew's calendars. Leads can book estimates without a single phone call.",
-    icon: <Zap className="text-[#7A00D6]" size={20} />
+    icon: <Zap className="text-[#2563EB]" size={20} />
   },
   {
     title: "CRM Synchronization",
     description: "Seamless data flow into your dispatch or CRM software. No more manual entry errors.",
-    icon: <BarChart3 className="text-[#7A00D6]" size={20} />
+    icon: <BarChart3 className="text-[#2563EB]" size={20} />
   }
 ];
 
@@ -33,7 +33,7 @@ export default function LeadCapturePage() {
       <nav className="fixed top-0 left-0 w-full z-50 px-6 py-8 md:px-12 lg:px-20 pointer-events-none">
         <Link 
           href="/#scenarios" 
-          className="group pointer-events-auto flex items-center gap-4 bg-white/[0.03] backdrop-blur-md border border-white/[0.05] px-6 py-3 rounded-full w-fit hover:border-[#7A00D6] transition-all duration-500"
+          className="group pointer-events-auto flex items-center gap-4 bg-white/[0.03] backdrop-blur-md border border-white/[0.05] px-6 py-3 rounded-full w-fit hover:border-[#2563EB] transition-all duration-500"
         >
           <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" />
           <span className="font-mono text-[10px] uppercase tracking-[0.2em]">Back to Registry</span>
@@ -58,8 +58,8 @@ export default function LeadCapturePage() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
            >
               <div className="flex items-center justify-center lg:justify-start gap-4 mb-6">
-                <div className="w-2 h-2 rounded-full bg-[#7A00D6]" />
-                <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#7A00D6] font-bold">Solutions_v1.0</span>
+                <div className="w-2 h-2 rounded-full bg-[#2563EB]" />
+                <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#2563EB] font-bold">Solutions_v1.0</span>
               </div>
               <h1 className="font-serif text-6xl md:text-8xl lg:text-9xl tracking-tighter leading-[0.9] mb-8">
                 Frictionless <br /> <span className="italic text-[#EDEDEB]/30">Lead Capture.</span>
@@ -89,7 +89,7 @@ export default function LeadCapturePage() {
             </div>
             
             <div className="flex flex-col gap-6 bg-white/[0.02] p-8 rounded-sm border border-white/[0.05]">
-               <h3 className="font-mono text-[10px] uppercase tracking-[0.4em] text-[#7A00D6] font-black">Typical Bottlenecks:</h3>
+               <h3 className="font-mono text-[10px] uppercase tracking-[0.4em] text-[#2563EB] font-black">Typical Bottlenecks:</h3>
                <ul className="flex flex-col gap-4">
                  {["Missed after-hours calls", "Incomplete contact data", "Manual quote scheduling", "Slow response latency"].map((item) => (
                    <li key={item} className="flex items-center gap-4 text-white/40 text-sm">
@@ -109,9 +109,9 @@ export default function LeadCapturePage() {
                 initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ delay: idx * 0.1, duration: 0.6 }}
-                className="group p-8 border border-white/[0.05] hover:border-[#7A00D6]/30 transition-all duration-500 flex flex-col gap-6"
+                className="group p-8 border border-white/[0.05] hover:border-[#2563EB]/30 transition-all duration-500 flex flex-col gap-6"
               >
-                <div className="w-12 h-12 rounded-sm bg-white/[0.03] flex items-center justify-center group-hover:bg-[#7A00D6]/10 transition-colors">
+                <div className="w-12 h-12 rounded-sm bg-white/[0.03] flex items-center justify-center group-hover:bg-[#2563EB]/10 transition-colors">
                   {spec.icon}
                 </div>
                 <div className="flex flex-col gap-3">
@@ -124,7 +124,7 @@ export default function LeadCapturePage() {
             ))}
 
             {/* Dynamic Result Card */}
-            <div className="p-8 bg-[#7A00D6] rounded-sm flex flex-col justify-between min-h-[300px]">
+            <div className="p-8 bg-[#2563EB] rounded-sm flex flex-col justify-between min-h-[300px]">
                <div className="flex flex-col gap-2">
                  <span className="font-mono text-[10px] uppercase tracking-[0.4em] text-white/60 font-black">Performance_Benchmark</span>
                  <h4 className="font-serif text-5xl text-white italic tracking-tighter">94%</h4>
@@ -141,7 +141,7 @@ export default function LeadCapturePage() {
       <section className="relative py-24 bg-white/[0.01] border-y border-white/[0.03]">
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20">
            <div className="flex flex-col items-center text-center mb-20">
-             <span className="font-mono text-[10px] uppercase tracking-[0.6em] text-[#7A00D6] mb-4">Implementation_Flow</span>
+             <span className="font-mono text-[10px] uppercase tracking-[0.6em] text-[#2563EB] mb-4">Implementation_Flow</span>
              <h2 className="font-serif text-4xl md:text-6xl text-[#EDEDEB] tracking-tighter">
                How We <span className="italic text-[#EDEDEB]/30">Build It.</span>
              </h2>
@@ -189,7 +189,7 @@ export default function LeadCapturePage() {
             </h2>
             <Link 
               href="/#contact"
-              className="px-10 py-5 bg-[#7A00D6] text-white font-mono text-[11px] uppercase tracking-[0.4em] font-black hover:bg-[#8A10E6] transition-all duration-500 shadow-[0_0_30px_rgba(122,0,214,0.3)]"
+              className="px-10 py-5 bg-[#2563EB] text-white font-mono text-[11px] uppercase tracking-[0.4em] font-black hover:bg-[#8A10E6] transition-all duration-500 shadow-[0_0_30px_rgba(37, 99, 235,0.3)]"
             >
               Start Your Blueprint
             </Link>

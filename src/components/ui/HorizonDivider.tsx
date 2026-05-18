@@ -17,7 +17,7 @@ export const HorizonDivider = () => {
         transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
         className="h-px w-full max-w-5xl"
         style={{
-          background: "linear-gradient(90deg, transparent 0%, rgba(122, 0, 214, 0.15) 50%, transparent 100%)",
+          background: "linear-gradient(90deg, transparent 0%, rgba(37, 99, 235, 0.15) 50%, transparent 100%)",
         }}
       />
     </div>
