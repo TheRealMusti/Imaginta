@@ -28,21 +28,21 @@ interface PrincipleItem {
 const PRINCIPLES: PrincipleItem[] = [
   {
     num: "01",
-    title: "Simple & Clear",
-    tagline: "Easy for your customers to use",
-    desc: "We design clean, modern layouts that guide your visitors exactly where they need to go. No clutter, no confusing menus—just a smooth experience that makes buying or contacting you easy.",
+    title: "Your brand",
+    tagline: "Look as good as you are",
+    desc: "A visual identity that makes your business look as good as it actually is. Logo, colours, typography, and guidelines — everything consistent, everything considered.",
   },
   {
     num: "02",
-    title: "Fast & Reliable",
-    tagline: "Websites that load in seconds",
-    desc: "A slow website loses customers. We write clean, optimized code so your site loads instantly on phones, tablets, and desktops. We handle all the technical details so you never have to worry.",
+    title: "Your website",
+    tagline: "Fast, beautiful, built to convert",
+    desc: "Fast, beautiful, and built to convert visitors into customers. Works perfectly on every phone and loads in under a second. We handle every technical detail.",
   },
   {
     num: "03",
-    title: "Built to Last",
-    tagline: "A digital presence you own",
-    desc: "We build websites that look modern and stay professional for years to come. We don't use cheap, slow templates. We build custom solutions that represent your brand perfectly.",
+    title: "Your growth",
+    tagline: "We stay long after launch",
+    desc: "We do not disappear after launch day. We monitor your performance, improve what is working, and plan what is next. Most of our clients have been with us for over a year.",
   },
 ];
 
@@ -181,7 +181,7 @@ const PrincipleCard = ({
         <div className="flex justify-between items-center w-full">
           <div className="flex items-center gap-4">
             <span
-              className="font-mono text-sm font-semibold tracking-wider font-sans"
+              className="font-mono text-sm font-semibold tracking-wider"
               style={{
                 color: isMobileActive
                   ? "var(--color-accent, hsl(var(--hue-accent, 40) var(--sat-accent, 48%) var(--l-accent, 62%)))"
@@ -278,7 +278,7 @@ export const About = () => {
                 className="text-[10px] uppercase tracking-[0.25em] font-semibold"
                 style={{ color: "hsl(var(--hue-accent, 40) var(--sat-accent, 48%) var(--l-accent, 62%) / 0.85)" }}
               >
-                Philosophy
+                What we do
               </span>
             </motion.div>
           </div>
@@ -293,9 +293,9 @@ export const About = () => {
               className="font-serif leading-[1.05] tracking-[-0.03em] text-[#EDEDEB] mb-8"
               style={{ fontSize: "clamp(32px, 4.8vw, 62px)" }}
             >
-              We build premium websites <br />
-              that help your business <br />
-              grow <span className="italic" style={{ color: GOLD_AMBER }}>online.</span>
+              We take care of your <br />
+              entire digital world. <br />
+              <span className="italic" style={{ color: GOLD_AMBER }}>So you can focus on your business.</span>
             </motion.h2>
 
             <motion.p
@@ -306,7 +306,7 @@ export const About = () => {
               className="max-w-2xl text-base md:text-lg leading-relaxed"
               style={{ color: "var(--color-text-secondary)" }}
             >
-              We are a Brussels-based digital agency building custom websites for businesses worldwide. We believe a website should load instantly and look beautiful. We handle all the design and code, so you can focus on running your business.
+              We are a Brussels-based studio that builds brands, websites, and digital tools for businesses that are serious about growth. You do not need to understand code or design — that is exactly what we are here for.
             </motion.p>
           </div>
         </div>

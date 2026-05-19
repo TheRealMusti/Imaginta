@@ -3,19 +3,18 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { ArrowUpRight } from "lucide-react";
 
 /* ── Constants ─────────────────────────────────────────────────────── */
-const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+import { EASE as SILKY_EASE } from "@/lib/motion";
 const WARM_PINK = "var(--color-accent, hsl(352, 40%, 68%))";
 
 const TESTIMONIALS = [
   {
-    quote: "Imaginta made our website work as hard as we do. Our sales tripled in just a few months.",
-    metric: "3x More Sales",
-    author: "Marcus T.",
-    company: "Apex Climate Control",
-    tag: "SALES_GROWTH"
+    quote: "Imaginta made us look like the company we always knew we were. Within three months of the rebrand we had more new members than in the previous year combined. The website, the brand — it finally matches the experience inside.",
+    metric: "+140% memberships",
+    author: "Lifestyle Gym",
+    company: "Brussels, Belgium",
+    tag: "BRAND_GROWTH"
   },
   {
     quote: "They fixed our booking system and saved us hours of work every week. The results were immediate.",
@@ -50,7 +49,7 @@ export const ClientVoices = () => {
   return (
     <section 
       id="testimonials"
-      className="relative w-full bg-[#09090B] h-[69vh] max-h-[69vh] flex flex-col items-center justify-center overflow-hidden perspective-[2000px] border-b border-white/[0.04]"
+      className="relative w-full bg-[var(--color-void)] h-[69vh] max-h-[69vh] flex flex-col items-center justify-center overflow-hidden perspective-[2000px] border-b border-white/[0.04]"
     >
       {/* ── Atmospheric Void (Lightweight Warm Pink wash) ── */}
       <div className="absolute inset-0 pointer-events-none">

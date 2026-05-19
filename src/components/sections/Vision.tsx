@@ -50,7 +50,7 @@ const MagneticLink = ({
   );
 };
 
-const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+import { EASE as SILKY_EASE } from "@/lib/motion";
 const WARM_PINK = "var(--color-accent, hsl(352, 40%, 68%))";
 
 const fadeIn = (delay: number) => ({
@@ -68,7 +68,7 @@ export const Vision = () => {
   return (
     <section 
       id="vision"
-      className="bg-[#09090B] w-full min-h-[86vh] lg:h-[86vh] flex items-center py-24 lg:py-0 overflow-hidden border-b border-white/[0.04]"
+      className="bg-[var(--color-void)] w-full min-h-[86vh] lg:h-[86vh] flex items-center py-24 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       <div className="max-w-[1800px] w-full mx-auto px-6 md:px-12 lg:px-20">
 
@@ -83,7 +83,7 @@ export const Vision = () => {
             className="col-span-1 md:col-span-2"
           >
             <span className="font-sans text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em]" style={{ color: WARM_PINK }}>
-              OUR VISION
+              Ready when you are
             </span>
           </motion.div>
 
@@ -96,8 +96,8 @@ export const Vision = () => {
               viewport={VIEWPORT_ONCE}
               className="font-serif text-[clamp(2.5rem,7.5vw,7.5rem)] leading-[0.9] tracking-tighter text-[#EDEDEB] mb-12 lg:mb-20"
             >
-              We Build <br className="hidden lg:block" />
-              Absolute <span className="italic" style={{ color: WARM_PINK }}>Leverage</span>.
+              Your business deserves better <br className="hidden lg:block" />
+              <span className="italic" style={{ color: WARM_PINK }}>than a website that just sits there.</span>
             </motion.h2>
 
             {/* ── 3. The Narrative (Column 6-10) ── */}
@@ -108,24 +108,14 @@ export const Vision = () => {
                   initial="hidden"
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
-                  className="font-sans text-xl md:text-2xl text-[#EDEDEB] leading-relaxed font-light font-sans"
+                  className="font-sans text-xl md:text-2xl text-[#EDEDEB] leading-relaxed font-light"
                 >
-                  We build digital engines that put you years ahead of your market. We simplify your operations, accelerate your growth, and secure your dominance.
-                </motion.p>
-
-                <motion.p
-                  variants={fadeIn(0.3)}
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={VIEWPORT_ONCE}
-                  className="font-sans text-lg md:text-xl text-[#EDEDEB]/70 leading-relaxed font-light font-sans"
-                >
-                  We act as your long-term technical force. We handle all the complexity so you can focus completely on what you do best: <span className="italic font-semibold" style={{ color: WARM_PINK }}>winning.</span>
+                  Every week your digital presence is either helping your business grow or holding it back. There is no in between.
                 </motion.p>
 
                 {/* ── 4. The Magnetic CTA ── */}
                 <motion.div
-                  variants={fadeIn(0.4)}
+                  variants={fadeIn(0.3)}
                   initial="hidden"
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
@@ -137,7 +127,7 @@ export const Vision = () => {
                   >
                     <div className="w-12 h-px group-hover/cta:w-20 transition-all duration-500 ease-[0.16,1,0.3,1]" style={{ backgroundColor: "var(--color-border-accent-strong, hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.3))" }} />
                     <span className="font-sans text-xs font-bold uppercase tracking-[0.2em]" style={{ color: WARM_PINK }}>
-                      Scale Now
+                      Start a project
                     </span>
                   </MagneticLink>
                 </motion.div>

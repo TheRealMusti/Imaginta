@@ -12,32 +12,32 @@ const STRAWBERRY = "var(--color-accent, hsl(355, 35%, 65%))";
 const SCENARIOS = [
   {
     id: "01",
-    title: "Automated Revenue Pipelines",
-    description: "Eliminate latency in your sales cycle. We engineer high-speed customer acquisition systems that capture, qualify, and secure high-intent leads instantly—operating silently in the background.",
-    tag: "Capital Flow",
-    impact: "94% Speed-to-Lead",
+    title: "A gym doing exceptional work that nobody outside their street knew about.",
+    description: "Premium facilities, expert coaches, results that spoke for themselves — but a generic logo and a slow website were sending potential members straight to competitors.",
+    tag: "Fitness & Wellness",
+    impact: "+140% new memberships",
     image: "/images/use-cases/revenue-pipeline.png",
-    specs: ["Instant SLA Qualified", "Asynchronous Delivery", "CRM Pipeline Sync"],
+    specs: ["Brand Identity", "Web Development"],
     link: "/solutions/lead-capture"
   },
   {
     id: "02",
-    title: "Bespoke Delivery Portals",
-    description: "Retain high-value accounts through absolute delivery transparency. We build secure, custom project portals that organize resources, automate progression logs, and eliminate email overhead completely.",
-    tag: "Client Retention",
-    impact: "80% Retention Lift",
+    title: "A restaurant fully booked by word of mouth — with no digital presence to show for it.",
+    description: "An exceptional dining experience that existed only in the memories of regulars. No online booking, no updated website, no way for new customers to find them.",
+    tag: "Hospitality",
+    impact: "+180% online reservations",
     image: "/images/use-cases/delivery-portal.png",
-    specs: ["Secure Client Vault", "Automated Deliveries", "Zero Email Friction"],
+    specs: ["Brand Identity", "Development"],
     link: "/blog/client-portals"
   },
   {
     id: "03",
-    title: "Unified Commerce Engines",
-    description: "Connect physical retail channels with high-performance digital stores. We integrate inventory frameworks and secure transactional checkouts that synchronize online volume with in-store operations seamlessly.",
-    tag: "Retail Synergy",
-    impact: "Zero Inventory Friction",
+    title: "A skincare brand with world-class formulas and a Canva logo.",
+    description: "Three years of research, clinically tested products, and no brand system to match. Invisible in a market where packaging is the first sale.",
+    tag: "Beauty & Skincare",
+    impact: "+280% social engagement",
     image: "/images/use-cases/commerce-engine.png",
-    specs: ["Real-time Inventory Sync", "Sub-Second Checkout", "Multi-Warehouse Routing"],
+    specs: ["Brand Identity", "Packaging", "AI Content"],
     link: "/blog/online-selling"
   },
 ];
@@ -55,9 +55,9 @@ export const UseCases = () => {
 
   return (
     <section 
-      id="scenarios"
+      id="usecases"
       data-atmosphere="usecases"
-      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-12 lg:py-0 overflow-hidden border-b border-white/[0.04]"
+      className="relative w-full bg-[var(--color-void)] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-12 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       {/* ── Dynamic Reactive Background Glow (Lightweight & Eye-Relaxing Strawberry Rose) ── */}
       <div className="absolute inset-0 pointer-events-none z-0 transition-all duration-1000">
@@ -77,14 +77,14 @@ export const UseCases = () => {
           <div className="space-y-3">
             <div className="flex items-center gap-2.5">
               <div className="w-1.5 h-1.5 rounded-full" style={{ background: STRAWBERRY }} />
-              <span className="font-sans text-[10px] uppercase tracking-[0.25em] font-semibold" style={{ color: STRAWBERRY }}>STRATEGIC SCENARIOS</span>
+              <span className="font-sans text-[10px] uppercase tracking-[0.25em] font-semibold" style={{ color: STRAWBERRY }}>Real problems we&rsquo;ve solved</span>
             </div>
             <h2 className="font-serif text-5xl md:text-7xl text-[#EDEDEB] tracking-tighter leading-none font-light">
-              Strategic <span className="italic text-[#EDEDEB]/30 font-extralight">Impact.</span>
+              Recognise your <span className="italic text-[#EDEDEB]/30 font-extralight">situation?</span>
             </h2>
           </div>
           <p className="font-sans text-xs md:text-sm text-[#EDEDEB]/45 max-w-xs leading-relaxed font-light">
-            Realized integrations mapping modern operational logic directly to measurable business performance.
+            These are not case studies written to impress other designers. They are business challenges we have solved — the kind you might be facing right now.
           </p>
         </header>
 
@@ -168,7 +168,7 @@ export const UseCases = () => {
                                 <span className="font-serif text-lg md:text-xl text-[#EDEDEB]/80 font-light italic">{item.impact}</span>
                               </div>
                               <div className="flex flex-col">
-                                <span className="font-sans text-[9px] uppercase tracking-[0.2em] font-bold mb-1" style={{ color: STRAWBERRY }}>Infrastructure</span>
+                                <span className="font-sans text-[9px] uppercase tracking-[0.2em] font-bold mb-1" style={{ color: STRAWBERRY }}>Services</span>
                                 <div className="flex flex-wrap gap-x-4 gap-y-1">
                                   {item.specs.map((spec) => (
                                     <span key={spec} className="font-sans text-[10px] text-white/40 tracking-wide uppercase font-medium">{spec}</span>
@@ -183,7 +183,7 @@ export const UseCases = () => {
                               className="flex items-center gap-2 font-mono text-[9px] tracking-[0.25em] transition-colors uppercase pt-2 font-semibold"
                               style={{ color: STRAWBERRY }}
                             >
-                              Explore System Framework →
+                              See how we solved it →
                             </Link>
                           </div>
                         </motion.div>
@@ -215,7 +215,7 @@ export const UseCases = () => {
                         className="object-cover"
                         priority
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#09090B]/40 via-transparent to-transparent opacity-60" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-void)]/40 via-transparent to-transparent opacity-60" />
                     </motion.div>
                   </AnimatePresence>
 

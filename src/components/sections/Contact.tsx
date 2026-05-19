@@ -56,7 +56,7 @@ export const Contact = () => {
                 transition={{ duration: 1 }}
                 className="font-sans text-xs font-semibold uppercase tracking-[0.3em] text-[var(--color-accent)]"
               >
-                08 / PARTNERSHIP
+                Get in touch
               </motion.div>
 
               <motion.h2 
@@ -66,8 +66,8 @@ export const Contact = () => {
                 viewport={{ once: true }}
                 className="font-serif text-6xl md:text-8xl lg:text-[6.5rem] text-[#EDEDEB] leading-[0.95] tracking-tighter font-light"
               >
-                Let's build <br />
-                <span className="italic font-normal text-[#EDEDEB]/30">something real.</span>
+                Let&rsquo;s talk about <br />
+                <span className="italic font-normal text-[#EDEDEB]/30">your project.</span>
               </motion.h2>
 
               <motion.p 
@@ -77,7 +77,7 @@ export const Contact = () => {
                 viewport={{ once: true }}
                 className="max-w-lg font-sans text-xl lg:text-2xl text-[#EDEDEB]/60 leading-relaxed font-light"
               >
-                We collaborate with forward-thinking brands and institutions to engineer clean, enduring digital environments. The next phase begins with a conversation.
+                Tell us about your business and what you are trying to achieve. We will reply within two hours during Brussels business hours — with a straight answer, not a sales pitch.
               </motion.p>
             </div>
 
@@ -89,7 +89,7 @@ export const Contact = () => {
               className="space-y-3"
             >
               <span className="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-[#EDEDEB]/40 block">
-                DIRECT INQUIRIES
+                Or reach us directly
               </span>
               <a 
                 href="mailto:hello@imaginta.com" 
@@ -123,7 +123,7 @@ export const Contact = () => {
                       <input 
                         required
                         type="text" 
-                        placeholder="Alex Carter" 
+                        placeholder="Your name" 
                         value={formData.name}
                         onChange={(e) => setFormData({...formData, name: e.target.value})}
                         className="w-full bg-transparent border-b border-white/10 focus:border-[var(--color-accent)] py-4 text-xl text-white placeholder:text-white/20 focus:outline-none focus-visible:outline-none transition-colors duration-700 font-light"
@@ -138,7 +138,7 @@ export const Contact = () => {
                       <input 
                         required
                         type="email" 
-                        placeholder="alex@enterprise.com" 
+                        placeholder="Your email address" 
                         value={formData.email}
                         onChange={(e) => setFormData({...formData, email: e.target.value})}
                         className="w-full bg-transparent border-b border-white/10 focus:border-[var(--color-accent)] py-4 text-xl text-white placeholder:text-white/20 focus:outline-none focus-visible:outline-none transition-colors duration-700 font-light"
@@ -153,7 +153,7 @@ export const Contact = () => {
                       <input 
                         required
                         type="text" 
-                        placeholder="Carter Ventures" 
+                        placeholder="Business name (optional)" 
                         value={formData.company}
                         onChange={(e) => setFormData({...formData, company: e.target.value})}
                         className="w-full bg-transparent border-b border-white/10 focus:border-[var(--color-accent)] py-4 text-xl text-white placeholder:text-white/20 focus:outline-none focus-visible:outline-none transition-colors duration-700 font-light"
@@ -174,11 +174,12 @@ export const Contact = () => {
                           style={{ color: formData.service ? "white" : "rgba(255,255,255,0.25)" }}
                         >
                           <option value="" disabled className="bg-[#09090B] text-white/30">Select service...</option>
-                          <option value="Full Suite" className="bg-[#09090B] text-white">Full Suite (Brand, Product, Code)</option>
-                          <option value="Commerce Architecture" className="bg-[#09090B] text-white">Digital Commerce Architecture</option>
-                          <option value="High-Performance Website" className="bg-[#09090B] text-white">High-Performance Website</option>
-                          <option value="Automation Systems" className="bg-[#09090B] text-white">AI & Workflow Automation</option>
-                          <option value="Consulting & Strategy" className="bg-[#09090B] text-white">Consulting & Strategy</option>
+                          <option value="Brand identity" className="bg-[#09090B] text-white">Brand identity — logo, colours, visual system</option>
+                          <option value="Website" className="bg-[#09090B] text-white">Website — design and development</option>
+                          <option value="Product design" className="bg-[#09090B] text-white">Product design — app or platform</option>
+                          <option value="AI tools" className="bg-[#09090B] text-white">AI tools — automation and smart workflows</option>
+                          <option value="Full package" className="bg-[#09090B] text-white">Full package — brand, website, and more</option>
+                          <option value="Not sure yet" className="bg-[#09090B] text-white">Not sure yet — let&rsquo;s figure it out together</option>
                         </select>
                         <div className="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-white/20 group-hover:text-white/40 transition-colors">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M19 9l-7 7-7-7" /></svg>
@@ -200,11 +201,11 @@ export const Contact = () => {
                           style={{ color: formData.budget ? "white" : "rgba(255,255,255,0.25)" }}
                         >
                           <option value="" disabled className="bg-[#09090B] text-white/30">Select budget range...</option>
-                          <option value="Under $15k" className="bg-[#09090B] text-white">Under $15k</option>
-                          <option value="$15k - $30k" className="bg-[#09090B] text-white">$15k - $30k</option>
-                          <option value="$30k - $60k" className="bg-[#09090B] text-white">$30k - $60k</option>
-                          <option value="$60k - $120k" className="bg-[#09090B] text-white">$60k - $120k</option>
-                          <option value="$120k+" className="bg-[#09090B] text-white">$120k+</option>
+                          <option value="Under €10,000" className="bg-[#09090B] text-white">Under &euro;10,000</option>
+                          <option value="€10,000 – €25,000" className="bg-[#09090B] text-white">&euro;10,000 &ndash; &euro;25,000</option>
+                          <option value="€25,000 – €50,000" className="bg-[#09090B] text-white">&euro;25,000 &ndash; &euro;50,000</option>
+                          <option value="€50,000+" className="bg-[#09090B] text-white">&euro;50,000+</option>
+                          <option value="Let's discuss" className="bg-[#09090B] text-white">Let&rsquo;s discuss</option>
                         </select>
                         <div className="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-white/20 group-hover:text-white/40 transition-colors">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M19 9l-7 7-7-7" /></svg>
@@ -226,10 +227,10 @@ export const Contact = () => {
                           style={{ color: formData.timeline ? "white" : "rgba(255,255,255,0.25)" }}
                         >
                           <option value="" disabled className="bg-[#09090B] text-white/30">Select timeline...</option>
-                          <option value="Immediate" className="bg-[#09090B] text-white">Immediate (within 30 days)</option>
-                          <option value="1-3 Months" className="bg-[#09090B] text-white">1 - 3 Months</option>
-                          <option value="3-6 Months" className="bg-[#09090B] text-white">3 - 6 Months</option>
-                          <option value="Flexible" className="bg-[#09090B] text-white">Flexible / Strategic Planning</option>
+                          <option value="ASAP" className="bg-[#09090B] text-white">As soon as possible</option>
+                          <option value="1-3 Months" className="bg-[#09090B] text-white">Within 1&ndash;3 months</option>
+                          <option value="3-6 Months" className="bg-[#09090B] text-white">Within 3&ndash;6 months</option>
+                          <option value="Still planning" className="bg-[#09090B] text-white">Still planning — no rush</option>
                         </select>
                         <div className="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-white/20 group-hover:text-white/40 transition-colors">
                           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M19 9l-7 7-7-7" /></svg>
@@ -245,12 +246,17 @@ export const Contact = () => {
                     </label>
                     <textarea 
                       required
-                      placeholder="Describe your vision, requirements, and target outcomes..."
+                      placeholder="Tell us about your business, what you are building, and the challenge you want to solve."
                       value={formData.vision}
                       onChange={(e) => setFormData({...formData, vision: e.target.value})}
                       className="w-full bg-transparent border-b border-white/10 focus:border-[var(--color-accent)] py-4 text-xl text-white placeholder:text-white/20 focus:outline-none focus-visible:outline-none transition-colors duration-700 font-light resize-none h-32"
                     />
                   </div>
+
+                  {/* Reassurance line */}
+                  <p className="font-sans text-xs text-[#EDEDEB]/30 tracking-wide">
+                    We reply within 2 hours &middot; Mon&ndash;Fri 9:00&ndash;18:00 Brussels time &middot; No commitment required
+                  </p>
 
                   {/* Enhanced Interactive Premium Button */}
                   <motion.button
@@ -268,7 +274,7 @@ export const Contact = () => {
                       backgroundColor: "color-mix(in srgb, var(--color-accent) 4%, transparent)",
                     }}
                   >
-                    <span>{isSubmitting ? "Transmitting..." : "Contact Us"}</span>
+                    <span>{isSubmitting ? "Sending..." : "Send message"}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-500 text-[var(--color-accent)]" />
                   </motion.button>
                 </motion.form>
@@ -283,14 +289,14 @@ export const Contact = () => {
                       Thank <span className="italic">you.</span>
                     </h3>
                     <p className="text-[#EDEDEB]/50 font-light text-lg max-w-md leading-relaxed">
-                      We have received your message. A partner will review your inquiry and reach out within 24 hours.
+                      We have received your message. We will reply within two hours during Brussels business hours.
                     </p>
                   </div>
                   <button
                     onClick={() => setIsSubmitted(false)}
                     className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#EDEDEB]/40 hover:text-white transition-colors duration-500 border-b border-white/10 hover:border-white pb-1"
                   >
-                    Send another inquiry
+                    Send another message
                   </button>
                 </motion.div>
               )}

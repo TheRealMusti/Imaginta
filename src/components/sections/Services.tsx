@@ -19,34 +19,34 @@ const SERVICES: Service[] = [
   {
     id: "01",
     title: "Brand Identity",
-    tagline: "Valuable form & system",
+    tagline: "Look as good as you are",
     description:
-      "We design memorable brand systems that assert instant authority, translating your company's core intelligence into a flawless, classical design system.",
-    deliverables: ["Guidelines", "Typography", "Logo Systems"],
+      "We create the look and feel of your business. Logo, colours, typography, photography direction, and brand guidelines. The things that make someone recognise you instantly.",
+    deliverables: ["Visual Identity", "Logo Design", "Brand Guidelines"],
   },
   {
     id: "02",
-    title: "Digital Architecture",
-    tagline: "Flawless engineering",
+    title: "Web Development",
+    tagline: "Fast, secure, mobile-first",
     description:
-      "We build ultra-fast, perfectly secure, and scalable modern web applications. By utilizing headless engines, we achieve 100/100 Core Web Vitals.",
-    deliverables: ["Next.js", "Headless APIs", "Performance Tuning"],
+      "We build your website or platform from scratch — fast, secure, and mobile-first. Whether you need a simple site, an online booking system, or an e-commerce store, we build it properly.",
+    deliverables: ["Websites", "E-commerce", "Booking Systems"],
   },
   {
     id: "03",
     title: "Product Design",
-    tagline: "Effortless interaction",
+    tagline: "Tested with real users",
     description:
-      "We create digital interfaces that are completely effortless to navigate, reducing friction and translating complex workflows into crystal-clear product journeys.",
-    deliverables: ["User Research", "UX Prototyping", "Design Systems"],
+      "We design the digital experiences your customers interact with. Booking flows, app interfaces, dashboards — each tested with real users before a line of code is written.",
+    deliverables: ["UX Research", "Interface Design", "Prototyping"],
   },
   {
     id: "04",
-    title: "Creative Strategy",
-    tagline: "Strategic scaling",
+    title: "AI & Automation",
+    tagline: "Work smarter, not harder",
     description:
-      "We align your business objectives with technological reality, designing the strategic blueprints and roadmaps required to scale your digital presence.",
-    deliverables: ["Market Analysis", "Growth Funnels", "Product Audits"],
+      "We connect smart tools that save you time. Automated replies, content generation, and workflow shortcuts — things that used to require a full team, running quietly in the background.",
+    deliverables: ["Workflow Automation", "AI Content", "Integrations"],
   },
 ];
 
@@ -79,7 +79,7 @@ export const Services = () => {
                 className="text-[10px] uppercase tracking-[0.25em] font-semibold"
                 style={{ color: JUNGLE_GREEN }}
               >
-                Capabilities
+                Our services
               </span>
             </motion.div>
 
@@ -91,8 +91,8 @@ export const Services = () => {
               className="font-serif leading-[1.15] tracking-[-0.03em] text-[#EDEDEB] mb-6 animate-fade"
               style={{ fontSize: "clamp(32px, 4vw, 54px)" }}
             >
-              Crafts engineered <br />
-              to compound your digital <span className="italic" style={{ color: JUNGLE_GREEN }}>authority.</span>
+              Everything your business needs online — <br />
+              <span className="italic" style={{ color: JUNGLE_GREEN }}>handled by one team.</span>
             </motion.h2>
           </div>
 
@@ -104,7 +104,7 @@ export const Services = () => {
             className="text-sm md:text-base leading-relaxed max-w-sm"
             style={{ color: "rgba(237, 237, 235, 0.7)" }}
           >
-            We do not deliver cosmetic touchups. We build deep-infrastructure solutions, structuring brands and engineering products that perform under absolute load.
+            No juggling five different freelancers. No explaining the same brief twice. One studio, four disciplines, one connected system.
           </motion.p>
         </div>
 

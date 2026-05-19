@@ -131,9 +131,11 @@
   --color-text-display: var(--color-text-primary);
   --color-text-muted: var(--color-text-tertiary);
 
-  /* Accent (legacy aliases for existing component usage) */
+  /* LEGACY ALIAS — update to var(--color-accent) when all references cleared */
   --color-vintage-gold: var(--color-accent);
+  /* LEGACY ALIAS — update to var(--color-accent) when all references cleared */
   --color-vintage-bone: var(--color-text-primary);
+  /* LEGACY ALIAS — update to var(--color-accent) when all references cleared */
   --color-accent-teal: var(--color-accent);
 
   /* Animations */

@@ -15,21 +15,18 @@ const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const SCROLL_THRESHOLD = 100;
 
 const PRIMARY_LINKS = [
-  { name: "Solutions", href: "#solutions" },
-  { name: "Scenarios", href: "#scenarios" },
-  { name: "Methodology", href: "#process" },
-  { name: "Infrastructure", href: "#hosting" },
-];
-
-const SECONDARY_LINKS = [
-  { name: "Tech Stack", href: "#tech-stack" },
+  { name: "Work", href: "#usecases" },
+  { name: "Services", href: "#services" },
+  { name: "Process", href: "#process" },
   { name: "Contact", href: "#contact" },
 ];
 
+const SECONDARY_LINKS: { name: string; href: string }[] = [];
+
 const SOCIAL_LINKS = [
-  { name: "LinkedIn", href: "#" },
-  { name: "Instagram", href: "#" },
-  { name: "Twitter / X", href: "#" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/company/imaginta" },
+  { name: "Instagram", href: "https://www.instagram.com/imaginta" },
+  { name: "Twitter / X", href: "https://x.com/imaginta" },
 ];
 
 /* ── Hamburger Toggle ── */
@@ -217,13 +214,13 @@ const NavOverlay = ({
                   transition={{ delay: 0.3, duration: 0.7, ease: SILKY_EASE }}
                   className="space-y-6"
                 >
-                  <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#DCA03C]">Studio Registry</span>
+                  <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#DCA03C]">About us</span>
                   <div className="space-y-4">
                     <p className="font-serif italic text-2xl text-[#EDEDEB] leading-relaxed">
-                      Transforming commercial ambitions into digital dominance.
+                      Helping businesses look and work their best online.
                     </p>
                     <p className="font-sans text-sm text-[#EDEDEB]/40 font-light leading-relaxed max-w-sm">
-                      Our laboratory synthesizes elite design and strategic engineering to architect the future of global enterprise.
+                      We are a Brussels-based studio building brands, websites, and digital tools for businesses that want to grow.
                     </p>
                   </div>
                 </motion.div>
@@ -239,7 +236,7 @@ const NavOverlay = ({
                     <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-white/30">Location</span>
                     <div className="flex items-center gap-3 text-[#EDEDEB]/50">
                       <Globe className="w-4 h-4 text-[#DCA03C]" />
-                      <span className="font-sans text-xs tracking-widest">GLOBAL / REMOTE</span>
+                      <span className="font-sans text-xs tracking-widest">BRUSSELS, BELGIUM</span>
                     </div>
                   </motion.div>
                   <motion.div 
@@ -249,7 +246,7 @@ const NavOverlay = ({
                     transition={{ delay: 0.45, duration: 0.6, ease: SILKY_EASE }}
                     className="space-y-4"
                   >
-                    <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-white/30">Inquiry</span>
+                    <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-white/30">Say hello</span>
                     <a href="mailto:hello@imaginta.com" className="font-sans text-xs tracking-[0.2em] text-[#EDEDEB]/50 hover:text-[#DCA03C] transition-colors">
                       HELLO@IMAGINTA.COM
                     </a>
@@ -260,9 +257,12 @@ const NavOverlay = ({
               <div className="space-y-8 mt-16 lg:mt-0">
                 <div className="flex gap-10">
                   {SOCIAL_LINKS.map((link, idx) => (
-                    <motion.a 
-                      key={link.name} 
-                      href={link.href} 
+                    <motion.a
+                      key={link.name}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Follow Imaginta on ${link.name}`}
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 5 }}

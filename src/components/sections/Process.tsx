@@ -9,31 +9,31 @@ const TURQUOISE_BLUSH = "var(--color-accent, hsl(172, 22%, 60%))";
 const STEPS = [
   {
     id: "01",
-    title: "We Listen",
-    subtitle: "Your Vision & Goals",
-    description: "We start by understanding your business and your customers. We learn what you need to grow and how we can help you get there faster.",
-    tags: ["Your Goals", "Business Needs", "Market Research"]
+    title: "We listen first",
+    subtitle: "Your goals, your customers, your market",
+    description: "Before anything else we learn about your business, your customers, and what success actually looks like for you. One honest conversation usually tells us everything we need.",
+    tags: ["Your goals", "Your customers", "Your market"]
   },
   {
     id: "02",
-    title: "We Map It Out",
-    subtitle: "A Clear Strategy",
-    description: "We create a step-by-step plan for your project. We make sure every part of your website is easy to use and helps your business succeed.",
-    tags: ["Easy Use", "Smart Planning", "Clear Roadmap"]
+    title: "We show you the vision",
+    subtitle: "Brand concepts, design mockups, your feedback",
+    description: "We design what your brand or website could look like and present it clearly. You give feedback, we refine. Nothing gets built until you are genuinely excited about what you see.",
+    tags: ["Brand concepts", "Design mockups", "Your feedback"]
   },
   {
     id: "03",
-    title: "We Build It",
-    subtitle: "Expert Development",
-    description: "Our team builds your project using the best tools available. We make it fast, beautiful, and ready to handle your customers with ease.",
-    tags: ["Fast Loading", "Great Design", "Secure Code"]
+    title: "We build it properly",
+    subtitle: "Weekly updates, quality testing, full build",
+    description: "We turn approved designs into a real, working product. You see progress every week — not a big reveal after months of silence. We handle all the technical complexity.",
+    tags: ["Weekly updates", "Quality testing", "Full build"]
   },
   {
     id: "04",
-    title: "We Perfect It",
-    subtitle: "Launch & Support",
-    description: "We test everything to make sure it works perfectly on every device. Once it's ready, we help you launch and stay by your side as you grow.",
-    tags: ["Final Testing", "Easy Launch", "Ongoing Support"]
+    title: "We launch together — and stay",
+    subtitle: "Full deployment, ongoing support, growth planning",
+    description: "Launch day is handled end to end. And then we stay. Unlike agencies that disappear after the invoice, we check in regularly, improve what is working, and plan what comes next.",
+    tags: ["Full deployment", "Ongoing support", "Growth planning"]
   },
 ];
 
@@ -50,7 +50,7 @@ export const Process = () => {
     <section 
       id="process"
       data-atmosphere="process"
-      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-16 lg:py-0 overflow-hidden border-b border-white/[0.04]"
+      className="relative w-full bg-[var(--color-void)] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-16 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       {/* ── Background Elements ── */}
       <div className="absolute inset-0 pointer-events-none">
@@ -65,10 +65,10 @@ export const Process = () => {
           <header className="flex flex-col gap-4 lg:gap-6">
             <div className="flex items-center gap-3">
               <div className="w-1.5 h-1.5 rounded-full" style={{ background: TURQUOISE_BLUSH }} />
-              <span className="font-sans text-[10px] uppercase tracking-[0.2em] font-semibold" style={{ color: TURQUOISE_BLUSH }}>Methodology</span>
+              <span className="font-sans text-[10px] uppercase tracking-[0.2em] font-semibold" style={{ color: TURQUOISE_BLUSH }}>How it works</span>
             </div>
             <h2 className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#EDEDEB] tracking-tighter leading-none">
-              Strategic <br /> <span className="italic text-[#EDEDEB]/30">Flow.</span>
+              Here&rsquo;s exactly what happens <br /> <span className="italic text-[#EDEDEB]/30">when you work with us.</span>
             </h2>
           </header>
 

@@ -6,7 +6,7 @@ import { ArrowUpRight, ArrowUp, Globe, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /* ── Constants ── */
-const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+import { EASE as SILKY_EASE } from "@/lib/motion";
 
 /* ── Magnetic Interaction ── */
 const MagneticElement = ({
@@ -56,17 +56,17 @@ const MagneticElement = ({
 
 /* ── Data ── */
 const NAV_LINKS = [
-  { name: "Solutions", href: "#solutions" },
-  { name: "Scenarios", href: "#scenarios" },
-  { name: "Methodology", href: "#process" },
-  { name: "Infrastructure", href: "#hosting" },
+  { name: "Work", href: "#usecases" },
+  { name: "Services", href: "#services" },
+  { name: "Process", href: "#process" },
+  { name: "Contact", href: "#contact" },
 ];
 
 const SOCIAL_LINKS = [
-  { name: "Instagram", href: "#" },
-  { name: "LinkedIn", href: "#" },
-  { name: "Twitter / X", href: "#" },
-  { name: "Dribbble", href: "#" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/company/imaginta" },
+  { name: "Instagram", href: "https://www.instagram.com/imaginta" },
+  { name: "Twitter / X", href: "https://x.com/imaginta" },
+  { name: "Dribbble", href: "https://dribbble.com/imaginta" },
 ];
 
 export const Footer = () => {
@@ -114,7 +114,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="relative w-full bg-[#09090B] text-[#EDEDEB] pt-40 pb-12 overflow-hidden selection:bg-[#DCA03C]/40 selection:text-white">
+    <footer className="relative w-full bg-[var(--color-void)] text-[#EDEDEB] pt-40 pb-12 overflow-hidden selection:bg-[#DCA03C]/40 selection:text-white">
       
       {/* Cinematic Inline CSS Keyframes for Light Shimmer on Parabolic Curve */}
       <style>{`
@@ -133,7 +133,7 @@ export const Footer = () => {
         <svg 
           viewBox="0 0 1440 80" 
           preserveAspectRatio="none" 
-          className="absolute bottom-0 w-full h-[80px] text-[#09090B]"
+          className="absolute bottom-0 w-full h-[80px] text-[var(--color-void)]"
         >
           {/* Solid base curve blending into background */}
           <path 
@@ -207,7 +207,7 @@ export const Footer = () => {
               className="flex items-center gap-4"
             >
               <div className="w-1.5 h-1.5 rounded-full bg-[#DCA03C] shadow-[0_0_12px_rgba(220,160,60,0.6)]" />
-              <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#DCA03C]">Imaginta Creative Lab</span>
+              <span className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#DCA03C]">Ready when you are</span>
             </motion.div>
 
             {/* Cinematic Staggered Mask Title Reveal */}
@@ -223,7 +223,7 @@ export const Footer = () => {
                   variants={childVariants}
                   className="font-serif text-5xl md:text-7xl lg:text-8xl text-[#EDEDEB] leading-[0.9] tracking-tighter max-w-4xl font-light"
                 >
-                  Crafting beautiful digital homes
+                  Ready to stop leaving your digital presence to chance?
                 </motion.h2>
               </div>
               
@@ -232,7 +232,7 @@ export const Footer = () => {
                   variants={childVariants}
                   className="font-serif text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-tighter max-w-4xl font-light italic text-[#DCA03C]/35 select-none"
                 >
-                  where your business can grow.
+                  Tell us what you are building.
                 </motion.h2>
               </div>
             </motion.div>
@@ -246,7 +246,7 @@ export const Footer = () => {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="font-sans text-lg text-[#EDEDEB]/50 font-light max-w-sm lg:text-right leading-relaxed"
             >
-              We design clean websites that speak for your brand, secure client portals that handle the heavy lifting, and fast online stores that welcome your customers 24/7.
+              We will tell you honestly whether we are the right fit — no commitment, no pitch deck.
             </motion.p>
 
             <MagneticElement strength={0.15}>
@@ -255,7 +255,7 @@ export const Footer = () => {
                 className="group/cta relative flex items-center gap-6 px-10 py-5 bg-white/[0.005] hover:bg-white/[0.015] border border-white/[0.08] hover:border-[#DCA03C]/30 rounded-full text-[#EDEDEB]/80 hover:text-white transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.2)] hover:shadow-[0_12px_30px_rgba(220,160,60,0.15)]"
               >
                 <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-[#2563EB]/[0.04] to-[#DCA03C]/[0.04] transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/cta:translate-x-0 pointer-events-none" />
-                <span className="relative z-10 font-sans text-[11px] font-bold uppercase tracking-[0.2em]">Let's Build Something Beautiful</span>
+                <span className="relative z-10 font-sans text-[11px] font-bold uppercase tracking-[0.2em]">hello@imaginta.com</span>
                 <ArrowUpRight className="relative z-10 w-4 h-4 text-[#DCA03C] group-hover:text-white transition-colors duration-500 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </MagneticElement>
@@ -287,9 +287,12 @@ export const Footer = () => {
             <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#EDEDEB]/30">Connect</span>
             <nav className="flex flex-col gap-4">
               {SOCIAL_LINKS.map((link) => (
-                <a 
-                  key={link.name} 
+                <a
+                  key={link.name}
                   href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Follow Imaginta on ${link.name}`}
                   className="group/social relative font-sans text-sm text-[#EDEDEB]/50 hover:text-[#DCA03C] transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] uppercase tracking-[0.2em]"
                 >
                   {link.name}
@@ -300,15 +303,18 @@ export const Footer = () => {
 
           {/* Column 3: Global Presence */}
           <div className="lg:col-span-3 space-y-10">
-            <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#EDEDEB]/30">Operations</span>
+            <span className="font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-[#EDEDEB]/30">Studio</span>
             <div className="space-y-6">
               <div className="flex items-center gap-4 text-[#EDEDEB]/60">
                 <Globe className="w-4 h-4 text-[#DCA03C]" />
-                <span className="font-sans text-sm font-light tracking-wide">Remote First / Worldwide</span>
+                <span className="font-sans text-sm font-light tracking-wide">Brussels, Belgium</span>
               </div>
               <div className="flex items-center gap-4 text-[#EDEDEB]/60">
                 <Clock className="w-4 h-4 text-[#2563EB]" />
-                <span className="font-mono text-sm tracking-tighter">{time} Local Time</span>
+                <span className="font-sans text-sm font-light tracking-wide">Mon&ndash;Fri, 9:00&ndash;18:00 CET</span>
+              </div>
+              <div className="flex items-center gap-4 text-[#EDEDEB]/60">
+                <span className="font-sans text-sm font-light tracking-wide">EN &middot; FR &middot; AR</span>
               </div>
             </div>
           </div>
@@ -332,28 +338,28 @@ export const Footer = () => {
           {/* Left: Studio Branding */}
           <div className="space-y-2">
             <p className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-white">
-              Imaginta <span className="font-serif italic normal-case tracking-normal text-[#EDEDEB]/40 ml-2">Studio</span>
+              Imaginta <span className="font-serif italic normal-case tracking-normal text-[#EDEDEB]/40 ml-2">Your digital partner — not just your agency.</span>
             </p>
             <p className="font-sans text-[9px] uppercase tracking-[0.2em] text-[#EDEDEB]/20">
-              © 2026 All Rights Reserved
+              &copy; 2026 Imaginta
             </p>
           </div>
 
-          {/* Center: Strategic Focus */}
+          {/* Center: Signature */}
           <div className="hidden lg:block text-center space-y-2">
             <p className="font-serif italic text-lg text-[#EDEDEB]/40">
-              Beautiful Design, Smart Systems.
+              Built in Brussels, working worldwide.
             </p>
           </div>
 
-          {/* Right: Commercial Promise */}
+          {/* Right: Booking CTA */}
           <div className="text-left md:text-right space-y-2">
-            <p className="font-sans text-[11px] font-bold uppercase tracking-[0.4em] text-[#DCA03C]">
-              Engineered for Peace
-            </p>
-            <p className="font-sans text-[9px] uppercase tracking-[0.2em] text-[#EDEDEB]/20">
-              Established Globally
-            </p>
+            <a
+              href="/booking"
+              className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#DCA03C] hover:text-white transition-colors duration-500"
+            >
+              Book a 30-minute call
+            </a>
           </div>
 
         </div>
@@ -389,7 +395,7 @@ export const Footer = () => {
           </motion.span>
           
           {/* Soft mask for depth */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#09090B] via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-void)] via-transparent to-transparent" />
         </motion.div>
       </div>
     </footer>

@@ -9,18 +9,18 @@ import { cn } from "@/lib/utils";
 
 const SOLUTION_SPECS = [
   {
-    title: "Instant Qualification",
-    description: "Every lead is automatically vetted against your ideal customer profile within seconds of submission.",
-    icon: <Target className="text-[#2563EB]" size={20} />
-  },
-  {
-    title: "Zero-Lag Scheduling",
-    description: "Connect directly to your field crew's calendars. Leads can book estimates without a single phone call.",
+    title: "Instant response",
+    description: "Every enquiry gets an immediate, personalised reply — day or night. First contact happens in seconds, not hours.",
     icon: <Zap className="text-[#2563EB]" size={20} />
   },
   {
-    title: "CRM Synchronization",
-    description: "Seamless data flow into your dispatch or CRM software. No more manual entry errors.",
+    title: "Automatic booking",
+    description: "Qualified leads can book a call or consultation directly from the confirmation — no back-and-forth, no phone tag.",
+    icon: <Target className="text-[#2563EB]" size={20} />
+  },
+  {
+    title: "Connected to your workflow",
+    description: "Everything syncs to the tools you already use. Your team sees new leads in real time, without touching a spreadsheet.",
     icon: <BarChart3 className="text-[#2563EB]" size={20} />
   }
 ];
@@ -32,11 +32,11 @@ export default function LeadCapturePage() {
       {/* ── Fixed Navigation Overlay ── */}
       <nav className="fixed top-0 left-0 w-full z-50 px-6 py-8 md:px-12 lg:px-20 pointer-events-none">
         <Link 
-          href="/#scenarios" 
+          href="/"
           className="group pointer-events-auto flex items-center gap-4 bg-white/[0.03] backdrop-blur-md border border-white/[0.05] px-6 py-3 rounded-full w-fit hover:border-[#2563EB] transition-all duration-500"
         >
           <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" />
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em]">Back to Registry</span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.2em]">&larr; Back to home</span>
         </Link>
       </nav>
 
@@ -59,14 +59,13 @@ export default function LeadCapturePage() {
            >
               <div className="flex items-center justify-center lg:justify-start gap-4 mb-6">
                 <div className="w-2 h-2 rounded-full bg-[#2563EB]" />
-                <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#2563EB] font-bold">Solutions_v1.0</span>
+                <span className="font-mono text-[10px] uppercase tracking-[0.5em] text-[#2563EB] font-bold">Use case &middot; Lead generation</span>
               </div>
               <h1 className="font-serif text-6xl md:text-8xl lg:text-9xl tracking-tighter leading-[0.9] mb-8">
-                Frictionless <br /> <span className="italic text-[#EDEDEB]/30">Lead Capture.</span>
+                Turning your website into your best <span className="italic text-[#EDEDEB]/30">salesperson.</span>
               </h1>
               <p className="font-sans text-lg md:text-xl text-[#EDEDEB]/60 max-w-2xl leading-relaxed">
-                Transforming the bottleneck of missed calls into a 24/7 revenue engine. 
-                Automated qualification meets instant scheduling for the modern service business.
+                Most business websites collect enquiries. The best ones qualify, respond to, and book the right customers automatically.
               </p>
            </motion.div>
         </div>
@@ -80,18 +79,17 @@ export default function LeadCapturePage() {
           <div className="lg:col-span-5 flex flex-col gap-12">
             <div className="flex flex-col gap-6">
                <h2 className="font-serif text-4xl md:text-5xl tracking-tight text-[#EDEDEB]">
-                 The <span className="italic text-[#EDEDEB]/30">Friction</span> Problem.
+                 The problem with <span className="italic text-[#EDEDEB]/30">waiting.</span>
                </h2>
                <p className="font-sans text-text-muted/80 leading-relaxed">
-                 Traditional lead capture relies on human speed. If you miss the call or wait 10 minutes to email, 
-                 the lead is already talking to your competitor. Manual quoting is the death of scale.
+                 When a potential customer fills in your contact form and waits hours for a reply, they have already moved on to the next result. Speed matters more than most businesses realise.
                </p>
             </div>
             
             <div className="flex flex-col gap-6 bg-white/[0.02] p-8 rounded-sm border border-white/[0.05]">
-               <h3 className="font-mono text-[10px] uppercase tracking-[0.4em] text-[#2563EB] font-black">Typical Bottlenecks:</h3>
+               <h3 className="font-mono text-[10px] uppercase tracking-[0.4em] text-[#2563EB] font-black">Common pain points:</h3>
                <ul className="flex flex-col gap-4">
-                 {["Missed after-hours calls", "Incomplete contact data", "Manual quote scheduling", "Slow response latency"].map((item) => (
+                 {["Missed enquiries after business hours", "Leads waiting too long for a response", "Manual follow-up taking time away from real work", "No visibility into which leads are most valuable"].map((item) => (
                    <li key={item} className="flex items-center gap-4 text-white/40 text-sm">
                      <div className="w-1 h-1 bg-white/20 rounded-full" />
                      {item}
@@ -126,9 +124,9 @@ export default function LeadCapturePage() {
             {/* Dynamic Result Card */}
             <div className="p-8 bg-[#2563EB] rounded-sm flex flex-col justify-between min-h-[300px]">
                <div className="flex flex-col gap-2">
-                 <span className="font-mono text-[10px] uppercase tracking-[0.4em] text-white/60 font-black">Performance_Benchmark</span>
+                 <span className="font-sans text-[10px] uppercase tracking-[0.4em] text-white/60 font-bold">Result</span>
                  <h4 className="font-serif text-5xl text-white italic tracking-tighter">94%</h4>
-                 <p className="text-white/80 text-sm">Reduction in lead response latency across all integrated platforms.</p>
+                 <p className="text-white/80 text-sm">faster first response compared to manual follow-up.</p>
                </div>
                <ArrowRight size={32} className="text-white/40" />
             </div>
@@ -141,7 +139,7 @@ export default function LeadCapturePage() {
       <section className="relative py-24 bg-white/[0.01] border-y border-white/[0.03]">
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20">
            <div className="flex flex-col items-center text-center mb-20">
-             <span className="font-mono text-[10px] uppercase tracking-[0.6em] text-[#2563EB] mb-4">Implementation_Flow</span>
+             <span className="font-sans text-[10px] uppercase tracking-[0.4em] text-[#2563EB] mb-4 font-bold">How we build it</span>
              <h2 className="font-serif text-4xl md:text-6xl text-[#EDEDEB] tracking-tighter">
                How We <span className="italic text-[#EDEDEB]/30">Build It.</span>
              </h2>
@@ -151,30 +149,27 @@ export default function LeadCapturePage() {
               {/* Step 1 */}
               <div className="flex flex-col gap-6 relative">
                 <span className="font-serif text-7xl text-white/5 absolute -top-10 -left-6">01</span>
-                <h4 className="font-serif text-2xl text-[#EDEDEB]">Intelligent Capture</h4>
+                <h4 className="font-serif text-2xl text-[#EDEDEB]">We understand your customer journey</h4>
                 <p className="text-sm text-text-muted/60 leading-relaxed">
-                  We deploy custom web layers that capture intent, not just contact info. 
-                  Conditional logic vets the budget and scope instantly.
+                  We map out how potential customers find you, what they need to know, and where they drop off — so we can fix the gaps.
                 </p>
               </div>
 
               {/* Step 2 */}
               <div className="flex flex-col gap-6 relative">
                 <span className="font-serif text-7xl text-white/5 absolute -top-10 -left-6">02</span>
-                <h4 className="font-serif text-2xl text-[#EDEDEB]">Direct Calendar Bridge</h4>
+                <h4 className="font-serif text-2xl text-[#EDEDEB]">We build the capture and qualification layer</h4>
                 <p className="text-sm text-text-muted/60 leading-relaxed">
-                  The system checks your team's real-time availability and offers 
-                  qualified booking windows immediately after submission.
+                  Smart forms that respond instantly, qualify automatically, and let the right leads book directly into your calendar.
                 </p>
               </div>
 
               {/* Step 3 */}
               <div className="flex flex-col gap-6 relative">
                 <span className="font-serif text-7xl text-white/5 absolute -top-10 -left-6">03</span>
-                <h4 className="font-serif text-2xl text-[#EDEDEB]">Full Ecosystem Sync</h4>
+                <h4 className="font-serif text-2xl text-[#EDEDEB]">We connect it to your existing tools</h4>
                 <p className="text-sm text-text-muted/60 leading-relaxed">
-                  All data is injected into your dispatch or CRM software, 
-                  notifying your field crew and updating the sales pipeline.
+                  Everything syncs with your CRM, email, and team notifications — so your workflow stays exactly the way you like it.
                 </p>
               </div>
            </div>
@@ -185,13 +180,13 @@ export default function LeadCapturePage() {
       <section className="relative py-32 px-6 text-center">
          <div className="flex flex-col items-center gap-10">
             <h2 className="font-serif text-5xl md:text-7xl text-[#EDEDEB] tracking-tighter leading-none">
-              Ready to <span className="italic text-[#EDEDEB]/30">Automate?</span>
+              Ready to make your website <span className="italic text-[#EDEDEB]/30">work harder?</span>
             </h2>
-            <Link 
+            <Link
               href="/#contact"
-              className="px-10 py-5 bg-[#2563EB] text-white font-mono text-[11px] uppercase tracking-[0.4em] font-black hover:bg-[#8A10E6] transition-all duration-500 shadow-[0_0_30px_rgba(37, 99, 235,0.3)]"
+              className="px-10 py-5 bg-[#2563EB] text-white font-sans text-[11px] uppercase tracking-[0.2em] font-bold hover:bg-[#8A10E6] transition-all duration-500 rounded-full"
             >
-              Start Your Blueprint
+              Start a conversation
             </Link>
          </div>
       </section>

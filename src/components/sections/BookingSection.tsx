@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 
-const SILKY_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
+import { EASE as SILKY_EASE } from "@/lib/motion";
 
 export const BookingSection = () => {
   const [isHovered, setIsHovered] = useState(false);
@@ -44,7 +44,7 @@ export const BookingSection = () => {
           transition={{ duration: 0.8, ease: SILKY_EASE }}
           className="block font-sans text-[10px] font-bold tracking-[0.2em] text-[var(--color-text-tertiary)] uppercase"
         >
-          NEXT STEPS
+          READY WHEN YOU ARE
         </motion.span>
 
         {/* The Hook (Headline) */}
@@ -55,8 +55,8 @@ export const BookingSection = () => {
           transition={{ duration: 1.0, ease: SILKY_EASE, delay: 0.1 }}
           className="font-serif text-5xl md:text-7xl lg:text-[5.5rem] text-white tracking-tighter leading-[1.05] font-light max-w-3xl"
         >
-          Less friction. <br />
-          <span className="italic font-normal text-white/90">More momentum.</span>
+          Your business deserves better <br />
+          <span className="italic font-normal text-white/90">than a website that just sits there.</span>
         </motion.h2>
 
         {/* The Rhythm (Subtext Simplified) */}
@@ -67,7 +67,7 @@ export const BookingSection = () => {
           transition={{ duration: 1.2, ease: SILKY_EASE, delay: 0.2 }}
           className="font-sans text-base md:text-lg lg:text-xl text-[var(--color-text-secondary)] leading-relaxed font-light max-w-2xl mx-auto"
         >
-          We build websites and digital systems that actually work. Book a free 30-minute consultation call with us to discuss your project. No pressure, no sales pitch—just a friendly chat about your next steps.
+          Every week your digital presence is either helping your business grow or holding it back. There is no in between. Book a free 30-minute call to discuss your project.
         </motion.p>
 
         {/* ── Booking Portal Button ── */}
@@ -97,7 +97,7 @@ export const BookingSection = () => {
               transition={{ duration: 0.8, ease: SILKY_EASE }}
               className="w-full sm:w-auto rounded-full py-6 px-12 text-center text-xl font-light text-white tracking-wide border cursor-pointer select-none font-sans"
             >
-              Book Your Free Consultation Call
+              Book a free call
             </motion.button>
           </Link>
         </motion.div>

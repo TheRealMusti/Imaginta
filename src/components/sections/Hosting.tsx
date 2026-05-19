@@ -28,7 +28,7 @@ export const Hosting = () => {
   return (
     <section 
       id="hosting"
-      className="relative w-full bg-[#09090B] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-24 lg:py-0 overflow-hidden border-b border-white/[0.04]"
+      className="relative w-full bg-[var(--color-void)] min-h-[86vh] lg:h-[86vh] lg:max-h-[86vh] flex flex-col items-center justify-center py-24 lg:py-0 overflow-hidden border-b border-white/[0.04]"
     >
       {/* ── Background Detail ── */}
       <div className="absolute inset-0 pointer-events-none">

@@ -142,7 +142,7 @@ export const Solutions = () => {
     <div ref={sectionRef} className="relative h-[300vh] bg-[#09090B]">
       
       {/* Sticky Fullscreen Wrapper that pins the content in place */}
-      <div className="sticky top-0 h-screen w-full flex items-center overflow-hidden">
+      <div className="sticky top-[10vh] md:top-0 h-[80vh] md:h-screen w-full flex items-center overflow-hidden">
         
         <section
           id="solutions"
@@ -169,11 +169,11 @@ export const Solutions = () => {
             </div>
           </div>
 
-          <div className="relative z-10 w-full max-w-[1600px] mx-auto flex flex-col gap-12 md:gap-16">
+          <div className="relative z-10 w-full max-w-[1600px] mx-auto flex flex-col gap-6 md:gap-16">
             
             {/* Refined B2B Header */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-white/[0.04] pb-8">
-              <div className="lg:col-span-8 space-y-4">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 md:gap-8 items-end border-b border-white/[0.04] pb-4 md:pb-8">
+              <div className="lg:col-span-8 space-y-2 md:space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: ACTIVE_ACCENT, boxShadow: `0 0 8px ${ACTIVE_ACCENT}` }} />
                   <span className="text-[9px] uppercase tracking-[0.4em] font-mono font-semibold text-white/45">
@@ -186,7 +186,7 @@ export const Solutions = () => {
                 </h2>
               </div>
               <div className="lg:col-span-4 lg:text-right">
-                <p className="font-sans text-sm md:text-base text-[#EDEDEB]/45 leading-relaxed max-w-sm lg:ml-auto font-light font-sans">
+                <p className="font-sans text-sm md:text-base text-[#EDEDEB]/45 leading-relaxed max-w-sm lg:ml-auto font-light">
                   Highly deliberate digital solutions engineered behind high-ticket operations. <span className="text-white/60">Silent. Scalable. Authoritative.</span>
                 </p>
               </div>
@@ -214,7 +214,7 @@ export const Solutions = () => {
                         key={sol.id}
                         onMouseEnter={() => setHoveredIndex(index)}
                         onMouseLeave={() => setHoveredIndex(null)}
-                        className="relative group flex flex-col justify-between bg-white/[0.008] backdrop-blur-md border rounded-[24px] p-8 md:p-10 w-[310px] md:w-[370px] shrink-0 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-hidden"
+                        className="relative group flex flex-col justify-between bg-white/[0.008] backdrop-blur-md border rounded-[24px] p-6 md:p-10 w-[310px] md:w-[370px] shrink-0 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-hidden"
                         style={{
                           borderColor: hoveredIndex === index 
                             ? `${VINTAGE_GOLD}35` 
@@ -236,10 +236,8 @@ export const Solutions = () => {
                             backgroundSize: "16px 16px"
                           }}
                         />
-
-
-
-                        <div className="relative z-10 space-y-12">
+...
+                        <div className="relative z-10 space-y-6 md:space-y-12">
                           {/* Elegant Gold Numeral */}
                           <span 
                             className="block font-serif text-5.5xl md:text-7.5xl group-hover:text-opacity-25 transition-all duration-700 font-extralight italic select-none"
@@ -252,7 +250,7 @@ export const Solutions = () => {
                             {sol.metric}
                           </span>
 
-                          <div className="space-y-4">
+                          <div className="space-y-2 md:space-y-4">
                             <span className="block font-mono text-[9px] font-medium tracking-[0.3em] uppercase text-white/35 transition-colors group-hover:text-white/50 duration-500">
                               {sol.eyebrow}
                             </span>
@@ -267,7 +265,7 @@ export const Solutions = () => {
 
                         {/* Quiet Minimal Footer */}
                         <div 
-                          className="mt-12 pt-6 border-t border-white/[0.04] flex items-center justify-between text-[9px] font-mono transition-colors duration-500 tracking-[0.25em] uppercase font-semibold relative z-10"
+                          className="mt-6 md:mt-12 pt-4 md:pt-6 border-t border-white/[0.04] flex items-center justify-between text-[9px] font-mono transition-colors duration-500 tracking-[0.25em] uppercase font-semibold relative z-10"
                           style={{ color: hoveredIndex === index ? VINTAGE_GOLD : "rgba(255, 255, 255, 0.35)" }}
                         >
                           <span>{isStart ? "SWIPE TO BEGIN" : "CONTINUE SCROLL"}</span>
@@ -290,7 +288,7 @@ export const Solutions = () => {
                       key={sol.id}
                       onMouseEnter={() => setHoveredIndex(index)}
                       onMouseLeave={() => setHoveredIndex(null)}
-                      className="relative group flex flex-col justify-between bg-white/[0.008] backdrop-blur-md border rounded-[24px] p-8 md:p-10 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] cursor-pointer w-[310px] md:w-[370px] shrink-0 overflow-hidden"
+                      className="relative group flex flex-col justify-between bg-white/[0.008] backdrop-blur-md border rounded-[24px] p-6 md:p-10 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] cursor-pointer w-[310px] md:w-[370px] shrink-0 overflow-hidden"
                       style={{
                         borderColor: hoveredIndex === index 
                           ? "hsl(var(--hue-accent) var(--sat-accent) var(--l-accent) / 0.22)" 
@@ -315,7 +313,7 @@ export const Solutions = () => {
 
 
 
-                      <div className="relative z-10 space-y-10">
+                      <div className="relative z-10 space-y-6 md:space-y-10">
                         {/* Card Head */}
                         <div className="flex items-start justify-between">
                           {/* Outline Icon box */}
@@ -344,7 +342,7 @@ export const Solutions = () => {
                         </div>
 
                         {/* Card Content */}
-                        <div className="space-y-4">
+                        <div className="space-y-2 md:space-y-4">
                           <span className="block font-mono text-[9px] font-semibold tracking-[0.3em] uppercase transition-colors" style={{ color: hoveredIndex === index ? ACTIVE_ACCENT : "rgba(255, 255, 255, 0.3)" }}>
                             {sol.eyebrow}
                           </span>
@@ -358,12 +356,12 @@ export const Solutions = () => {
                       </div>
 
                       {/* Details list inside the card */}
-                      <div className="relative z-10 mt-12 pt-6 border-t border-white/[0.04] space-y-6">
-                        <div className="flex flex-col gap-3">
+                      <div className="relative z-10 mt-6 md:mt-12 pt-4 md:pt-6 border-t border-white/[0.04] space-y-4 md:space-y-6">
+                        <div className="flex flex-col gap-2 md:gap-3">
                           {sol.details!.map((detail, dIdx) => {
                             const detailIndex = `0${index}.${dIdx + 1}`;
                             return (
-                              <div key={dIdx} className="flex items-baseline gap-3.5 group/item">
+                              <div key={dIdx} className="flex items-baseline gap-2 md:gap-3.5 group/item">
                                 <span className="font-mono text-[8.5px] text-white/20 group-hover:text-[#EDEDEB]/40 group-hover/item:text-white/80 transition-colors duration-300 select-none">
                                   {detailIndex}
                                 </span>

@@ -9,7 +9,6 @@ import {
   AnimatePresence,
 } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { HorizonDivider } from "@/components/ui/HorizonDivider";
 import { AmbientCurrent } from "@/components/ui/AmbientCurrent";
 
 /* ─────────────────────────────────────────────────────────────
@@ -28,7 +27,7 @@ const HEADLINE_LINE2 = ["digital", "futures."];
 // ── Trust line rotation ───────────────────────────────────────
 const TRUST_LINES = [
   "Brand · Product · Code — all under one roof",
-  "96% client retention across 14-month engagements",
+  "96% client retention · 14-month average partnership",
   "Brussels studio · worldwide partnerships",
 ];
 
@@ -237,7 +236,6 @@ export default function Hero() {
                     fontStyle: "italic",
                     fontWeight: 400,
                     color: "rgba(var(--color-text-primary-raw, 245 242 237) / 0.38)",
-                    opacity: undefined,
                   }}
                 >
                   <span style={{ color: "var(--color-text-tertiary)" }}>
@@ -263,8 +261,8 @@ export default function Hero() {
                 maxWidth: 420,
               }}
             >
-              Brand, product, code, and AI — engineered as one system for
-              businesses that refuse to blend in.
+              Your website, your brand, your online tools — all handled.
+              No tech background needed on your side.
             </motion.p>
 
             {/* CTA cluster */}
@@ -332,7 +330,7 @@ export default function Hero() {
 
               {/* Ghost CTA */}
               <motion.a
-                href="#work"
+                href="#usecases"
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 group/ghost w-fit"
                 style={{
@@ -345,7 +343,7 @@ export default function Hero() {
                   letterSpacing: "0.01em",
                 }}
               >
-                View our work
+                See our work
                 <ArrowUpRight
                   className="w-3.5 h-3.5 transition-transform duration-300 group-hover/ghost:translate-x-0.5 group-hover/ghost:-translate-y-0.5"
                 />
@@ -438,7 +436,6 @@ export default function Hero() {
         }
       `}</style>
 
-      <HorizonDivider />
     </section>
   );
 }
